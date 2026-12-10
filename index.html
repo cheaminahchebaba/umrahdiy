@@ -1,43 +1,1210 @@
 <!doctype html>
 <html lang="ms">
 <head>
+<base target="_top">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Umrah DIY 2027</title>
-<meta name="description" content="Perancang perjalanan Umrah DIY 2027: senarai semak, itinerari, bajet dan panduan umrah.">
 <meta name="theme-color" content="#0c3a33">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Umrah 2027">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c3a33'/%3E%3Cg fill='none' stroke='%23c9a45c' stroke-width='3'%3E%3Crect x='18' y='18' width='28' height='28'/%3E%3Crect x='18' y='18' width='28' height='28' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<title>Umrah DIY 2027</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{--g9:#0c3a33;--g7:#1a5c50;--gold:#c9a45c}
-  *{box-sizing:border-box}
-  html,body{margin:0;height:100%}
-  body{font:16px/1.55 'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;color:#fff;display:flex;align-items:center;justify-content:center;padding:28px;
-    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23c9a45c' stroke-opacity='.16'%3E%3Crect x='18' y='18' width='28' height='28'/%3E%3Crect x='18' y='18' width='28' height='28' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(160deg,#0f4a40,var(--g9) 70%)}
-  main{max-width:440px;width:100%}
-  .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
-  h1{font-family:'Fraunces',Georgia,serif;font-size:42px;line-height:1.05;margin:12px 0 8px}
-  p{color:rgba(255,255,255,.78);margin:0 0 26px}
-  .route{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 28px;padding:0;list-style:none}
-  .route li{font-size:13px;font-weight:600;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:99px;padding:5px 12px}
-  a.btn{display:flex;align-items:center;justify-content:center;gap:10px;background:#fff;color:var(--g9);text-decoration:none;font-weight:700;font-size:17px;border-radius:16px;padding:17px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-  a.btn:active{transform:scale(.98)}
-  small{display:block;margin-top:16px;color:rgba(255,255,255,.6);font-size:13px;line-height:1.5}
-  small a{color:var(--gold)}
+:root{
+  --g9:#0c3a33;--g8:#124a41;--g7:#1a5c50;--g2:#d6e6df;--g1:#e7f0ec;--g0:#f1f6f3;
+  --gold:#c9a45c;--gold1:#f4ead6;--gold0:#fbf6ea;--brown:#a8733a;
+  --bg:#f6f3ec;--card:#fff;--ink:#1c2a27;--mut:#6c7a75;--line:#ece8de;
+  --red:#a5443a;--red0:#f9e7e3;--amb:#8f6410;--amb0:#fbf0d8;
+  --r:20px;--sh:0 1px 2px rgba(12,58,51,.05),0 8px 24px rgba(12,58,51,.07);
+  --ff:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --fd:'Fraunces',Georgia,'Times New Roman',serif;
+  --pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23c9a45c' stroke-opacity='.16'%3E%3Crect x='18' y='18' width='28' height='28'/%3E%3Crect x='18' y='18' width='28' height='28' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--ff);padding-bottom:calc(92px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--g7)}
+svg{flex:none}
+
+.hero{color:#fff;padding:calc(18px + env(safe-area-inset-top)) 20px 62px;background:var(--pat),linear-gradient(160deg,#0f4a40 0%,var(--g9) 70%)}
+.hero-in{max-width:720px;margin:auto}
+.toprow{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{font-family:var(--fd);font-weight:700;font-size:32px;line-height:1.1;margin:14px 0 6px;letter-spacing:-.01em}
+.hero p{margin:0;color:rgba(255,255,255,.78);font-size:14px}
+.hero .me{display:inline-flex;align-items:center;gap:7px;margin-top:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:99px;padding:4px 12px 4px 4px;font-size:12px;font-weight:600;color:#fff}
+.hero .me .av{width:24px;height:24px;font-size:11px}
+.pill-sync{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:99px;padding:6px 12px;font-size:12px;font-weight:600}
+.pill-sync i{width:8px;height:8px;border-radius:50%;background:#a7b8b2}
+.pill-sync.ok i{background:#71d79f}
+.pill-sync.dirty i,.pill-sync.saving i,.pill-sync.loading i{background:var(--gold)}
+.pill-sync.saving i,.pill-sync.loading i{animation:pulse 1s ease-in-out infinite}
+.pill-sync.error i,.pill-sync.conflict i{background:#ff8c7c}
+@keyframes pulse{50%{opacity:.3}}
+
+main{max-width:720px;margin:-44px auto 0;padding:0 14px;position:relative}
+main[inert]{opacity:.55;transition:opacity .2s}
+
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:16px;margin-bottom:12px}
+.card.list{padding:4px 16px}
+.sec{display:flex;justify-content:space-between;align-items:center;margin:22px 4px 10px}
+.sec h2{font-family:var(--fd);font-size:20px;font-weight:600;margin:0}
+.link{background:none;border:0;color:var(--g7);font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:2px;padding:6px 0}
+.mut{color:var(--mut)}.sm{font-size:13px}
+.pre{white-space:pre-line;margin:0}
+.empty{color:var(--mut);text-align:center;padding:18px 6px;margin:0}
+.grow{flex:1;min-width:0}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.bar{height:8px;background:var(--g1);border-radius:99px;overflow:hidden}
+.bar span{display:block;height:100%;background:linear-gradient(90deg,var(--g7),#2c7a6a);border-radius:99px;transition:width .4s}
+.bar.thin{height:5px}
+.notice{background:var(--gold0);border:1px solid var(--gold1);border-radius:16px;padding:13px 15px;font-size:14px;line-height:1.55;margin-bottom:12px;color:#5b4a26}
+.notice.warn{background:var(--amb0);border-color:#f1dfb5;color:var(--amb)}
+.notice b{color:inherit}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;background:var(--g1);color:var(--g8);white-space:nowrap}
+.tag.ok{background:var(--g1);color:var(--g7)}.tag.part{background:var(--amb0);color:var(--amb)}
+.tag.todo{background:#f0eeea;color:#76706a}.tag.warn{background:var(--red0);color:var(--red)}
+.tag.gold{background:var(--gold1);color:#7a5c1f}
+
+.btn{border:0;border-radius:14px;padding:12px 16px;font-weight:600;background:var(--g7);color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none}
+.btn:active{transform:scale(.98)}
+.btn.soft{background:var(--g1);color:var(--g8)}
+.btn.warn{background:var(--red0);color:var(--red)}
+.btn.ghost{background:#fff;border:1.5px dashed #cfd9d4;color:var(--g7)}
+.btn.block{width:100%}
+.btn.sm{padding:9px 12px;border-radius:12px;font-size:14px}
+.btn[disabled]{opacity:.4}
+.ibtn{width:38px;height:38px;border-radius:12px;border:0;background:transparent;color:var(--mut);display:grid;place-items:center}
+.ibtn:active{background:var(--g0)}
+
+/* Pilihan nama */
+.av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;background:var(--g7);flex:none}
+.av.isteri{background:var(--brown)}.av.bersama{background:var(--gold)}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pbtn{border:2px solid var(--line);background:#fff;border-radius:18px;padding:14px 12px;text-align:left;display:flex;flex-direction:column;gap:8px;position:relative;transition:.15s}
+.pbtn.on{border-color:var(--g7);background:var(--g0)}
+.pbtn.on:after{content:"✓";position:absolute;top:10px;right:12px;width:22px;height:22px;border-radius:50%;background:var(--g7);color:#fff;font-size:13px;display:grid;place-items:center;font-weight:700}
+.pbtn b{font-size:13px;line-height:1.3;letter-spacing:.01em}
+.pbtn small{color:var(--mut);font-size:12px}
+.welcome{position:fixed;inset:0;z-index:80;background:var(--pat),linear-gradient(160deg,#0f4a40 0%,var(--g9) 70%);display:flex;align-items:center;justify-content:center;padding:24px;color:#fff;overflow:auto}
+.welcome .box{max-width:440px;width:100%}
+.welcome h2{font-family:var(--fd);font-size:30px;margin:8px 0 6px;line-height:1.15}
+.welcome p{color:rgba(255,255,255,.78);margin:0 0 22px}
+.welcome .pbtn{width:100%;flex-direction:row;align-items:center;gap:14px;padding:18px;margin-bottom:12px;color:var(--ink);border:0}
+.welcome .pbtn b{font-size:15px}
+.welcome .av{width:52px;height:52px;font-size:20px}
+
+/* Ringkasan */
+.hero-card{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px}
+.big{font-family:var(--fd);font-size:46px;font-weight:700;line-height:1;color:var(--g8)}
+.big.word{font-size:30px}
+.cap{font-weight:600;color:var(--g8);margin-top:4px}
+.cap2{font-size:13px;color:var(--mut);margin-top:6px}
+.ring{position:relative;width:96px;height:96px}
+.ring svg{width:96px;height:96px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:8;stroke-linecap:round}
+.ring .rb{stroke:var(--g1)}.ring .rf{stroke:var(--gold);transition:stroke-dashoffset .6s}
+.ring .rl{position:absolute;inset:0;display:grid;place-content:center;text-align:center;line-height:1.15}
+.ring b{font-size:19px;color:var(--g8)}.ring span{font-size:11px;color:var(--mut)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
+.stat small{display:block;color:var(--mut);font-size:12px;font-weight:500}
+.stat b{font-size:16px;color:var(--g8);white-space:nowrap}
+.stay,.rem{display:flex;align-items:center;gap:13px;padding:12px 0;border-top:1px solid var(--line);cursor:pointer}
+.stay:first-child,.rem:first-child{border-top:0}
+.nights,.dbox{width:50px;height:50px;border-radius:14px;background:var(--g0);display:grid;place-content:center;text-align:center;line-height:1.05;flex:none}
+.nights b,.dbox b{font-size:19px;color:var(--g8)}.nights span,.dbox span{font-size:10px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+.dbox.soon{background:var(--amb0)}.dbox.soon b{color:var(--amb)}
+.dbox.late{background:var(--red0)}.dbox.late b{color:var(--red)}
+.rem .t{font-weight:600;font-size:14px;line-height:1.35}
+.ticket{background:linear-gradient(135deg,var(--g8),var(--g9));color:#eaf3ef;position:relative;overflow:hidden}
+.ticket:after{content:"";position:absolute;right:-30px;top:-30px;width:120px;height:120px;border-radius:50%;border:18px solid rgba(201,164,92,.15)}
+.ticket .pre{font-size:14px;line-height:1.7;position:relative;z-index:1}
+
+/* Senarai semak */
+.search{display:flex;align-items:center;gap:8px;background:#fff;border-radius:16px;padding:4px 6px 4px 14px;box-shadow:var(--sh);margin-bottom:10px;color:var(--mut)}
+.search input{border:0;outline:0;background:transparent;flex:1;padding:10px 0;font-size:16px;color:var(--ink);min-width:0}
+.chips{display:flex;gap:7px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 14px;font-size:14px;font-weight:600;color:var(--mut);white-space:nowrap}
+.chip.on{background:var(--g7);border-color:var(--g7);color:#fff}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:#fff;border-radius:16px;padding:5px;box-shadow:var(--sh);margin-bottom:12px;gap:4px}
+.seg button{border:0;background:none;border-radius:12px;padding:9px 6px;font-weight:600;color:var(--mut);display:flex;align-items:center;justify-content:center;gap:6px;font-size:14px}
+.seg button .av{width:22px;height:22px;font-size:11px}
+.seg button.on{background:var(--g7);color:#fff}
+.seg button.on .av{background:#fff;color:var(--g7)}
+.summary{display:flex;align-items:center;gap:14px}
+.summary .num{font-family:var(--fd);font-size:28px;font-weight:700;color:var(--g8);line-height:1}
+.grp{padding:0;overflow:hidden}
+.ghead{width:100%;border:0;background:none;text-align:left;padding:15px 14px 14px 16px;display:grid;grid-template-columns:1fr auto;gap:8px 10px;align-items:center}
+.ghead .gt{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.ghead .gt b{font-size:16px}
+.ghead .bar{grid-column:1}
+.ghead svg{grid-row:1/3;grid-column:2;color:var(--mut);transition:transform .25s}
+.grp.open .ghead svg{transform:rotate(180deg)}
+.grp.full .ghead .gt b:after{content:" ✓";color:var(--g7)}
+.gbody{padding:0 16px 12px}
+.item{display:flex;align-items:flex-start;gap:12px;padding:12px 0;border-top:1px solid var(--line);cursor:pointer;user-select:none;-webkit-user-select:none}
+.card.list .item:first-child{border-top:0}
+.chk{width:26px;height:26px;border-radius:9px;border:2px solid #bfccc6;display:grid;place-items:center;color:transparent;flex:none;margin-top:1px;transition:.15s}
+.item.done .chk{background:var(--g7);border-color:var(--g7);color:#fff}
+.item .txt{flex:1;min-width:0;padding-top:2px}
+.item.done .txt>.tt{color:var(--mut);text-decoration:line-through;text-decoration-color:#b9c4bf}
+.item .note{font-size:13px;color:var(--mut);margin-top:3px;white-space:pre-line}
+.item .cat{font-size:11px;color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.item .ibtn{margin:-6px -8px -6px 0}
+.badges{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+.due,.gchip{font-size:12px;font-weight:600;display:inline-flex;align-items:center;gap:4px;padding:2px 9px;border-radius:99px;background:var(--g0);color:var(--g7);border:0}
+.due.soon{background:var(--amb0);color:var(--amb)}.due.late{background:var(--red0);color:var(--red)}
+.gchip{background:var(--gold1);color:#7a5c1f}
+.add{display:flex;gap:8px;margin-top:10px}
+.add input{flex:1;min-width:0;border:1px solid var(--line);background:var(--g0);border-radius:12px;padding:10px 12px;font-size:16px;outline:0}
+.add input:focus{border-color:var(--g7);background:#fff}
+
+/* Jadual */
+.tl{position:relative;padding-left:34px}
+.tl:before{content:"";position:absolute;left:13px;top:12px;bottom:12px;width:2px;background:linear-gradient(var(--gold),var(--g2))}
+.tli{position:relative}
+.tli .dot{position:absolute;left:-34px;top:16px;width:28px;height:28px;border-radius:50%;border:2px solid var(--gold);background:var(--bg);display:grid;place-items:center;color:transparent;padding:0}
+.tli.done .dot{background:var(--g7);border-color:var(--g7);color:#fff}
+.tli.done .card{opacity:.7}
+.tlh{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:6px}
+.tlh .day{font-size:11px;color:var(--gold);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.tlh b{display:block;font-size:16px}
+.tlh .ibtn{margin:-8px -10px 0 0}
+.tli .pre{font-size:14px;color:#3b4a46}
+.meta{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.5;margin-top:8px;padding:9px 11px;border-radius:12px}
+.meta.niat{background:var(--gold0);color:#5b4a26;border:1px solid var(--gold1)}
+.meta.solat{background:var(--g0);color:var(--g8)}
+.meta b{font-weight:700}
+.ptimes{display:grid;grid-template-columns:auto repeat(5,1fr);gap:4px 6px;font-size:12px;text-align:center;align-items:center}
+.ptimes .h{color:var(--mut);font-weight:600}
+.ptimes .c{font-weight:700;text-align:left}
+
+/* Bajet */
+.total{font-family:var(--fd);font-size:34px;font-weight:700;color:var(--g8);line-height:1.1;margin:2px 0 12px}
+.brow{display:flex;align-items:center;gap:12px;padding:13px 0;border-top:1px solid var(--line);cursor:pointer}
+.brow:first-child{border-top:0}
+.brow .nm{font-weight:600;font-size:14px;line-height:1.35}
+.brow .amt{text-align:right;flex:none}
+.brow .amt b{display:block;font-size:15px;white-space:nowrap}
+.brow .amt small{color:var(--mut);font-size:12px;white-space:nowrap}
+
+/* Panduan */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.step{background:var(--g0);border-radius:14px;padding:10px;text-align:center;font-size:12px;font-weight:600;color:var(--g8);border:0}
+.step i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--g7);color:#fff;font-style:normal;margin:0 auto 5px;font-size:13px}
+.acc{padding:0;overflow:hidden}
+.acc>button{width:100%;border:0;background:none;text-align:left;padding:15px 16px;display:flex;align-items:center;gap:12px}
+.acc>button b{flex:1;font-size:15px}
+.acc>button svg:last-child{color:var(--mut);transition:transform .25s}
+.acc.open>button svg:last-child{transform:rotate(180deg)}
+.acc .body{padding:0 16px 16px;font-size:14px;line-height:1.65}
+.acc .body h4{margin:14px 0 6px;font-size:14px;color:var(--g8)}
+.acc .body ul,.acc .body ol{margin:6px 0;padding-left:20px}
+.acc .body li{margin:3px 0}
+.acc .body p{margin:6px 0}
+.ar{font-family:'Amiri','Traditional Arabic',serif;font-size:24px;direction:rtl;text-align:right;line-height:2;color:var(--g9);background:var(--gold0);border-radius:14px;padding:10px 14px;margin:8px 0 4px}
+.rumi{font-style:italic;color:var(--g8);margin:2px 0}
+.pn{display:grid;place-items:center;width:30px;height:30px;border-radius:10px;background:var(--g0);color:var(--g7);font-weight:700;font-size:13px;flex:none}
+
+/* Lagi */
+.menu{padding:4px 6px}
+.mrow{width:100%;border:0;background:none;display:flex;align-items:center;gap:14px;padding:13px 10px;text-align:left;border-top:1px solid var(--line)}
+.mrow:first-child{border-top:0}
+.mic{width:42px;height:42px;border-radius:13px;background:var(--g0);color:var(--g7);display:grid;place-items:center;flex:none}
+.mrow b{display:block;font-size:15px}.mrow small{color:var(--mut)}
+.mrow>svg:last-child{color:#b5c0bb}
+.back{display:inline-flex;align-items:center;gap:4px;background:#fff;border:0;border-radius:99px;padding:8px 14px 8px 8px;font-weight:600;color:var(--g7);box-shadow:var(--sh);margin-bottom:12px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:14px;margin:0}
+.kv dt{color:var(--mut)}.kv dd{margin:0;font-weight:600;word-break:break-word}
+.ch{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.ch h3{margin:0;font-family:var(--fd);font-size:19px;font-weight:600}
+.ch .ibtn{margin:-8px -10px -8px 0}
+.lrow{display:flex;align-items:center;gap:12px;padding:13px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:600}
+.lrow:first-child{border-top:0}
+
+/* Navigasi */
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(255,255,255,.93);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+.nav-in{max-width:600px;margin:auto;display:grid;grid-template-columns:repeat(6,1fr)}
+.nav button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0 4px;font-size:10.5px;font-weight:600;color:#8b9893;position:relative}
+.nav button.on{color:var(--g7)}
+.nav button.on:before{content:"";position:absolute;top:-7px;width:22px;height:3px;border-radius:0 0 4px 4px;background:var(--gold)}
+
+/* Helaian */
+.ov{position:fixed;inset:0;z-index:50;background:rgba(8,32,28,.45);display:flex;align-items:flex-end;justify-content:center;opacity:0;pointer-events:none;transition:opacity .2s}
+.ov.show{opacity:1;pointer-events:auto}
+.sheet{background:#fff;width:100%;max-width:560px;max-height:92vh;overflow-y:auto;-webkit-overflow-scrolling:touch;border-radius:24px 24px 0 0;padding:8px 18px calc(16px + env(safe-area-inset-bottom));transform:translateY(100%);transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+.ov.show .sheet{transform:none}
+.grab{width:40px;height:5px;border-radius:9px;background:#dde3df;margin:4px auto 10px}
+.shh{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.shh h3{margin:0;font-family:var(--fd);font-size:21px;font-weight:600}
+.sheet label{display:block;font-size:13px;font-weight:600;color:var(--mut);margin:14px 0 6px}
+.sheet input:not([type=checkbox]),.sheet textarea{width:100%;border:1.5px solid #dfe5e1;border-radius:13px;padding:12px 13px;background:#fafbf9;font-size:16px;outline:0;-webkit-appearance:none;appearance:none;min-height:48px}
+.sheet input:focus,.sheet textarea:focus{border-color:var(--g7);background:#fff}
+.sheet textarea{resize:vertical;line-height:1.5}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+.sw{display:flex!important;align-items:center;gap:12px;color:var(--ink)!important;font-size:15px!important;background:var(--g0);border-radius:13px;padding:13px;cursor:pointer}
+.sw input{position:absolute;opacity:0;pointer-events:none}
+.sw .tr{width:46px;height:28px;border-radius:99px;background:#cfd8d4;position:relative;flex:none;transition:.2s}
+.sw .tr:after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:.2s}
+.sw input:checked+.tr{background:var(--g7)}
+.sw input:checked+.tr:after{left:21px}
+.shf{display:flex;gap:8px;margin-top:20px;position:sticky;bottom:calc(-16px - env(safe-area-inset-bottom));background:#fff;padding:10px 0 4px}
+.how{background:var(--g0);border-radius:16px;padding:14px;font-size:14px;line-height:1.6;margin-top:12px}
+.how h4{margin:0 0 6px;font-size:13px;color:var(--g7);text-transform:uppercase;letter-spacing:.06em}
+.how .pre{color:#2e3d39}
+.how .links{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.how .links a{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#fff;border-radius:12px;padding:10px 12px;text-decoration:none;font-weight:600;font-size:14px}
+
+.toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--g9);color:#fff;padding:10px 16px;border-radius:99px;font-size:14px;font-weight:600;opacity:0;transition:.25s;z-index:90;pointer-events:none;white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media(min-width:760px){.hero h1{font-size:38px}.big{font-size:54px}.nav button{font-size:12px}}
+@media(max-width:360px){.nav button{font-size:9.5px}.who .pbtn b{font-size:12px}}
+@media print{
+  .nav,.pill-sync,.ibtn,.btn,.add,.search,.chips,.back,.ov,.toast,.seg,.welcome{display:none!important}
+  body{background:#fff;padding:0}.hero{background:#fff;color:#000;padding:10px 0}.hero p{color:#444}
+  main{margin:0}.card{box-shadow:none;border:1px solid #ddd;break-inside:avoid}
+}
 </style>
 </head>
 <body>
-<main>
-  <span class="eyebrow">Perjalanan berdua</span>
-  <h1>Umrah DIY 2027</h1>
-  <p>Senarai semak, peringatan, itinerari, bajet dan panduan umrah dalam satu aplikasi.</p>
-  <ul class="route"><li>29 Jun – 11 Jul 2027</li><li>Mekah</li><li>Taif</li><li>Madinah</li><li>Doha</li></ul>
-  <a class="btn" href="https://script.google.com/macros/s/AKfycbxctMnqRDJqRGr36eaWMNCgrtG_TuM1S5EC_6vnscyFepwEvnaeXARX-KdsE5ABAFnj/exec" target="_top" rel="noopener">Buka aplikasi
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
-  <small>Untuk MOHD ROSLI BIN HUSSAIN &amp; SITI NABILAH BINTI KASDI.<br>Di iPhone: buka dalam Safari, kemudian Kongsi → Add to Home Screen.</small>
-</main>
+<header class="hero">
+  <div class="hero-in">
+    <div class="toprow"><span class="eyebrow" id="eyebrow">Perjalanan berdua</span><button class="pill-sync" id="pill" data-act="pill"></button></div>
+    <h1 id="h1">Umrah DIY 2027</h1>
+    <p id="sub"></p>
+    <button class="me" id="me" data-act="switchWho"></button>
+  </div>
+</header>
+<main id="view"></main>
+<nav class="nav"><div class="nav-in" id="nav"></div></nav>
+
+<div class="ov" id="ov">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="shT">
+    <div class="grab"></div>
+    <div class="shh"><h3 id="shT"></h3><button class="ibtn" data-act="close" aria-label="Tutup">✕</button></div>
+    <div id="shB"></div>
+    <div class="shf"><button class="btn warn" id="shDel" data-act="edDel">Padam</button><span class="grow"></span><button class="btn soft" data-act="close">Batal</button><button class="btn" id="shSave" data-act="edSave">Simpan</button></div>
+  </div>
+</div>
+<div id="welcome"></div>
+<div class="toast" id="toast"></div>
+<input id="importFile" type="file" accept=".json,application/json" hidden>
+
+<script>
+/* =====================================================================
+   1. ORANG
+   ===================================================================== */
+const PEOPLE={
+  suami:{name:'MOHD ROSLI BIN HUSSAIN',short:'Rosli',role:'Suami',ini:'R',tik:'157-7597436314 / 157-7597436315'},
+  isteri:{name:'SITI NABILAH BINTI KASDI',short:'Nabilah',role:'Isteri',ini:'N',tik:'157-7597436316 / 157-7597436317'}
+};
+const WHO_L={suami:'Rosli',isteri:'Nabilah',bersama:'Bersama'};
+
+/* =====================================================================
+   2. PANDUAN RINGKAS UNTUK ITEM (disimpan dalam kod, bukan dalam Sheet)
+   ===================================================================== */
+const L={
+  evisa:['Saudi eVisa (Visit Saudi)','https://visa.visitsaudi.com/'],
+  nusukUmrah:['Nusuk Umrah – visa & pakej','https://umrah.nusuk.sa/'],
+  nusuk:['Nusuk – laman rasmi','https://www.nusuk.sa/'],
+  moh:['KKM Saudi – syarat kesihatan umrah (PDF)','https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Documents/Health-Regulations-Umrah-EN.pdf'],
+  imi:['Jabatan Imigresen Malaysia – pasport','https://www.imi.gov.my/'],
+  qrZam:['Qatar Airways – syarat air Zamzam','https://www.qatarairways.com/tradeportal/en-sa/news-updates/2026/ZAMZAM-Water-Handling.html'],
+  qatar:['Visit Qatar – syarat visa','https://visitqatar.com/intl-en/plan-your-trip/visas'],
+  hhr:['Haramain High Speed Railway','https://sar.hhr.sa/'],
+  akuislam:['AkuIslam – Panduan Umrah','https://akuislam.com/haji-umrah/panduan-umrah/'],
+  ekonsular:['e-Konsular (KLN)','https://ekonsular.kln.gov.my/']
+};
+const GUIDE={
+  passport:{t:'Pasport',how:`• Pasport mesti sah sekurang-kurangnya 6 bulan dari tarikh masuk Saudi (29 Jun 2027), iaitu tamat selepas 29 Dis 2027.
+• Jika hampir tamat, perbaharui DAHULU sebelum memohon visa, kerana visa terikat pada nombor pasport.
+• Ejaan nama dalam tiket mesti sama seperti pasport.`,links:['imi']},
+  nusuk:{t:'Akaun Nusuk',how:`• Muat turun aplikasi Nusuk (iPhone/Android) atau guna laman nusuk.sa.
+• Setiap orang perlu akaun dengan pasport sendiri. Pasangan juga boleh ditambah sebagai ahli keluarga/peneman.
+• Selepas visa lulus, pautkan visa dalam akaun supaya permit boleh ditempah.
+• Nusuk digunakan untuk permit umrah (wajib, percuma) dan permit Raudhah.`,links:['nusuk']},
+  vaksin:{t:'Vaksin meningokokal',how:`• WAJIB: vaksin meningokokal ACYW untuk semua jemaah umrah.
+• Jenis konjugat sah 5 tahun dan mesti diambil sekurang-kurangnya 10 hari sebelum tiba. Untuk tiba 29 Jun, tarikh paling lewat ialah 19 Jun 2027.
+• Sasaran terbaik: April–Mei 2027, supaya ada masa jika stok habis atau ada kesan sampingan.
+• Dapatkan di klinik swasta atau klinik vaksin perjalanan. Minta Sijil Vaksinasi Antarabangsa (kad kuning) dengan nama ikut pasport.
+• Disarankan (tidak wajib): influenza dan COVID-19, ikut nasihat doktor.
+• Taif juga termasuk kawasan umrah dalam syarat kesihatan Saudi.`,links:['moh']},
+  visa:{t:'Visa Saudi',how:`• Rakyat Malaysia layak memohon eVisa pelancong Saudi (sah 1 tahun) yang membenarkan umrah di luar musim haji, atau visa umrah melalui Nusuk.
+• Musim umrah ditutup sekitar musim haji. Pada 2026, visa umrah dibuka semula pada 31 Mei. Untuk 2027, jangkakan pembukaan semula sekitar akhir Mei 2027. Sahkan tarikh rasmi.
+• Peraturan musim 1448H: visa umrah mesti digunakan untuk masuk dalam tempoh 30 hari selepas dikeluarkan. Oleh itu, mohon antara 1–12 Jun 2027 dan jangan terlalu awal.
+• Sediakan imbasan pasport, gambar berlatar putih, tempahan hotel dan tiket penerbangan. Insurans kesihatan Saudi biasanya termasuk dalam yuran.
+• Selepas lulus: simpan PDF, cetak 2 salinan, dan pautkan visa dalam Nusuk.`,links:['evisa','nusukUmrah']},
+  permit:{t:'Permit umrah (Nusuk)',how:`• Wajib bagi semua jemaah sebelum masuk Masjidil Haram untuk umrah. Percuma.
+• Aplikasi Nusuk → Perkhidmatan → Permit Umrah → pilih tarikh dan slot masa → tambah pasangan.
+• Umrah pertama 29 Jun: pilih slot selepas Isyak (cth. 22:00–24:00) supaya sempat daftar masuk hotel dan berehat.
+• Umrah kedua 3 Jul (Tan'im): pilih slot selepas Subuh atau selepas Isyak.
+• Tempah selepas visa lulus. Semak semula 2–3 hari sebelum tarikh.`,links:['nusuk']},
+  raudhah:{t:'Permit Raudhah',how:`• Ditempah melalui aplikasi Nusuk. Lelaki dan wanita diberi slot masa yang berbeza, jadi tempah berasingan.
+• Slot cepat penuh. Semak aplikasi pagi dan malam beberapa hari sebelum tiba di Madinah (5 Jul).
+• Biasanya ada had kekerapan bagi setiap akaun. Semak syarat terkini dalam aplikasi.
+• Hadir 30 minit awal di pintu yang ditetapkan dan bawa telefon dengan kod QR.`,links:['nusuk']},
+  insurans:{t:'Insurans',how:`• Insurans kesihatan Saudi dalam yuran visa hanya meliputi rawatan di Saudi.
+• Ambil insurans perjalanan tambahan yang meliputi Qatar, kelewatan penerbangan, bagasi dan pembatalan.
+• Tempoh perlindungan: 29 Jun–11 Jul 2027.`},
+  zamzam:{t:'Air Zamzam',how:`• Qatar Airways membenarkan maksimum 5 liter (5 kg) setiap penumpang yang berlepas dari Madinah, Jeddah atau Taif.
+• Hanya botol rasmi Projek Zamzam Raja Abdullah dibenarkan. Botol yang diisi sendiri tidak diterima.
+• TIDAK boleh dalam beg kabin dan TIDAK boleh dimasukkan ke dalam bagasi. Daftarkan sebagai barang berasingan di kaunter.
+• Hanya untuk penumpang yang telah menunaikan umrah atau haji.
+• Cara paling mudah: beli di kaunter Zamzam rasmi di lapangan terbang Madinah semasa daftar masuk pada 10 Jul. Sebab itu sasaran tiba 07:30.
+• Bagasi terus ke KLIA melalui Doha. Pastikan tag Zamzam bertulis KUL, dan simpan resit serta boarding pass.
+• Untuk diminum semasa di sana: air Zamzam disediakan percuma di Masjidil Haram dan Masjid Nabawi.`,links:['qrZam']},
+  niat:{t:'Niat dalam pesawat',how:`• Penerbangan QR1248 (Doha → Jeddah) melintasi kawasan miqat sebelum mendarat. Bagi yang datang dari luar, Jeddah bukan miqat.
+• Di Doha: lelaki tukar kepada kain ihram (di surau atau tandas lapangan terbang). Kemudian solat jamak taqdim Zuhur dan Asar secara qasar.
+• Dalam pesawat: berniat apabila kru mengumumkan miqat, biasanya 30–60 minit sebelum mendarat. Jika tiada pengumuman, berniat lebih awal sebagai langkah berhati-hati.
+• Lafaz: Nawaitul 'umrata wa ahramtu bihaa lillaahi ta'aalaa.
+• Selepas niat, baca talbiah sehingga memulakan tawaf.`},
+  ihram:{t:'Ihram',how:`• Sebelum niat: potong kuku, gunting misai, buang bulu yang perlu, mandi sunat ihram, dan pakai wangian pada badan (bukan pada kain).
+• Lelaki: dua helai kain ihram tidak berjahit. Kepala tidak ditutup. Selipar yang menampakkan buku lali.
+• Wanita: pakaian biasa yang menutup aurat. Muka dan tapak tangan tidak ditutup (tiada niqab atau sarung tangan).
+• Lihat menu Panduan untuk senarai larangan ihram.`},
+  haid:{t:'Haid semasa umrah',how:`• Wanita yang haid tetap berniat ihram di miqat seperti biasa.
+• Tawaf ditangguhkan sehingga suci dan selepas mandi wajib. Saie dilakukan selepas tawaf.
+• Larangan ihram kekal sepanjang menunggu suci.
+• Jika mahu menangguhkan haid dengan ubat, bincang dengan doktor 2–3 bulan lebih awal.
+• Jadual di Mekah memberi ruang: umrah pertama 29 Jun dan umrah kedua 4 Jul. Jika masih haid pada 4 Jul, tetap berniat di miqat dan tangguhkan tawaf sehingga suci. Rujuk ustaz jika masih haid menjelang 5 Jul.`},
+  wada:{t:"Tawaf Wada'",how:`• Tawaf Wada' ialah tawaf selamat tinggal sebelum meninggalkan Mekah: 7 pusingan, tanpa saie dan tanpa ihram.
+• 5 Jul (ke Madinah): lakukan selepas Subuh, kemudian check-out dan terus ke stesen Haramain. Selepas tawaf, jangan berlengah di Mekah.
+• 3 Jul (ke Taif, kemudian kembali ke Mekah): Taif kira-kira 90 km dari Mekah. Perlu atau tidak Tawaf Wada' apabila keluar tetapi akan kembali, sahkan dengan ustaz atau mutawif.
+• Wanita yang haid atau nifas dikecualikan.`},
+  taif:{t:'Taif (Susunan D)',how:`Susunan yang dipilih:
+• 3 Jul: Mekah → Taif dengan beg kecil sahaja. Bagasi besar ditinggalkan di bilik hotel Mekah.
+• 4 Jul: Taif → Mekah. Berniat umrah di Miqat Wadi Mahram (jalan Al-Hada) atau Qarnul Manazil, kemudian buat umrah selepas Isyak.
+• 5 Jul: Tawaf Wada', kemudian kereta api Haramain Mekah → Madinah.
+
+Kenapa dari Mekah? Taif hanya kira-kira 90 km (1.5–2 jam) dari Mekah, berbanding kira-kira 520 km dari Madinah.
+
+Hotel Mekah: tempah 6 malam berterusan (29 Jun–5 Jul). Satu malam (3 Jul) tidak digunakan, tetapi bagasi selamat di bilik dan tiada urusan check-out atau check-in semula.
+
+Tempat di Taif: Masjid Abdullah bin Abbas, Masjid Addas, pemandangan Al-Hada dan Al-Shafa, kereta kabel Al-Hada (jika beroperasi), Souq Taif. Malam lebih sejuk, jadi bawa jaket nipis.`},
+  miqattaif:{t:'Umrah dari miqat (4 Jul)',how:`• Pagi di Taif: potong kuku, gunting misai, mandi sunat ihram dan pakai wangian pada badan sebelum check-out.
+• Lelaki boleh memakai kain ihram di hotel atau di masjid miqat, yang ada tandas dan tempat wuduk.
+• Beritahu pemandu awal-awal supaya BERHENTI di Masjid Miqat Wadi Mahram (jalan Al-Hada, kira-kira 15 km dari pusat Taif). Jika pemandu ikut lebuh raya As-Sayl, berhenti di Masjid Miqat Qarnul Manazil.
+• Di masjid miqat: solat sunat ihram dua rakaat, kemudian niat umrah dan mula bertalbiah.
+• Jangan melepasi miqat tanpa berniat, kerana ini wajib umrah. Jika terlepas, dikenakan dam.
+• Selepas tiba di Mekah: berehat di hotel dalam keadaan ihram (jaga larangan ihram). Buat umrah selepas Isyak ikut slot permit Nusuk.`},
+  haramain:{t:'Kereta api Haramain',how:`• Haramain High Speed Railway ialah kereta api laju Mekah – Jeddah – KAEC – Madinah.
+• Mekah → Madinah kira-kira 2 jam 15 minit. Kelas ekonomi kira-kira SAR 120–150 seorang.
+• Tempah di sar.hhr.sa atau aplikasi HHR apabila jadual Julai 2027 dibuka. Pilih tren lewat pagi pada 5 Jul.
+• Stesen Mekah di Rusaifah, kira-kira 15–20 minit dengan teksi dari Masjidil Haram. Tiba 45–60 minit lebih awal.
+• Semak had bagasi semasa menempah.
+• Di Madinah: teksi dari stesen ke hotel kira-kira 15–20 minit.`,links:['hhr']},
+  qatar:{t:'Transit Doha',how:`• Rakyat Malaysia biasanya dikecualikan visa di Lapangan Terbang Hamad. Sahkan di Visit Qatar sebelum berangkat.
+• Bawa tempahan hotel Doha dan bukti penerbangan seterusnya (QR4993, 11 Jul).
+• Transit 18 jam 25 minit dan bagasi terus ke KLIA. Bawa beg kecil berisi pakaian salin untuk malam itu.`,links:['qatar']},
+  kursus:{t:'Kursus umrah',how:`• Hadiri kursus umrah di masjid berhampiran, Tabung Haji atau agensi. Sasarkan selesai sebelum April 2027.
+• Ulang kaji menu Panduan dalam aplikasi ini dan pautan AkuIslam.`,links:['akuislam']},
+  tawaf:{t:'Tawaf',how:`• Tujuh pusingan dengan Kaabah di sebelah kiri, bermula dan berakhir sejajar Hajarul Aswad.
+• Lelaki: idtiba' (bahu kanan terbuka) sepanjang tawaf umrah, dan ramal (langkah pendek dan pantas) pada 3 pusingan pertama jika tidak sesak.
+• Lihat menu Panduan → Tawaf.`},
+  tahallul:{t:'Tahallul',how:`• Lelaki: bercukur seluruh kepala lebih afdal, tetapi bergunting juga sah.
+• Wanita: gunting hujung rambut kira-kira seruas jari. Wanita tidak bercukur.
+• Minimum tiga helai rambut. Selepas tahallul, larangan ihram tamat.`},
+  ekonsular:{t:'e-Konsular',how:`• Daftar perjalanan di e-Konsular supaya Kedutaan/Konsulat Malaysia boleh menghubungi anda jika berlaku kecemasan.`,links:['ekonsular']}
+};
+
+/* =====================================================================
+   3. TEMPLAT SENARAI SEMAK v2 — [teks, tarikh sasaran, kunci panduan, nama lama]
+   ===================================================================== */
+const G=(name,who,items)=>({name,who,items:items.map(a=>{a=Array.isArray(a)?a:[a];const x={t:a[0],done:false,note:''};if(a[1])x.due=a[1];if(a[2])x.k=a[2];if(a[3])x.was=a[3];return x})});
+function personGroups(p){
+  const S=p==='suami',P=PEOPLE[p],N=P.short;
+  return [
+    G('Dokumen – '+N,p,[
+      ['Pasport sah melebihi 29 Dis 2027 (6 bulan selepas tiba)','2027-01-31','passport',['Pasport kedua-dua orang (sah sekurang-kurangnya 6 bulan ketika masuk Saudi)']],
+      ['Daftar akaun Nusuk','2027-02-28','nusuk',[S?'Akaun Nusuk suami':'Akaun Nusuk isteri']],
+      ['Suntikan meningokokal ACYW + sijil vaksin (paling lewat 19 Jun)','2027-05-31','vaksin',[S?'Vaksin meningokokal ACWY suami':'Vaksin meningokokal ACWY isteri']],
+      ['Mohon visa Saudi (1–12 Jun), simpan PDF dan cetak','2027-06-12','visa'],
+      ['Permit Umrah Nusuk: umrah pertama 29 Jun','2027-06-20','permit',['Semak dan tempah permit umrah jika diperlukan']],
+      ['Permit Umrah Nusuk: umrah kedua 4 Jul (dari miqat, selepas Isyak)','2027-06-20','permit',['Permit Umrah Nusuk: umrah kedua 3 Jul (pilihan)']],
+      ['Permit Raudhah (slot '+(S?'lelaki':'wanita')+')','2027-06-25','raudhah',[S?'Slot Raudhah suami':'Slot Raudhah isteri']],
+      'E-tiket '+P.tik+' disimpan dalam telefon',
+      ['Salinan pasport, visa dan sijil vaksin (cetak + digital)',null,null,['Salinan digital dan cetakan pasport, visa, tiket']],
+      ...(S?[]:[['Salinan sijil nikah (sokongan)',null,null,['Salinan sijil nikah (sokongan)']]]),
+      ['Aktifkan kad bank untuk kegunaan luar negara','2027-06-15',null,['Aktifkan kad luar negara']]
+    ]),
+    G('Kesihatan – '+N,p,[
+      ['Pemeriksaan kesihatan dan gigi','2027-04-30',null,['Pemeriksaan kesihatan dan pergigian jika perlu']],
+      ['Pertimbangkan suntikan influenza (ikut nasihat doktor)','2027-05-31',null,['Pertimbangkan influenza mengikut nasihat doktor']],
+      ...(S?[]:[['Bincang pengurusan haid dengan doktor','2027-04-30','haid',['Bincang pengurusan haid dengan doktor jika perlu']]]),
+      ['Ubat peribadi dan preskripsi (cukup 14 hari)',null,null,['Ubat peribadi dan preskripsi']],
+      ['Latihan berjalan 5–7 km sehari','2027-03-31',null,['Latihan berjalan kaki']]
+    ]),
+    G('Ibadah – '+N,p,[
+      ['Hadir kursus umrah','2027-03-31','kursus',['Kursus umrah berdua']],
+      ['Fahami niat, rukun, wajib dan larangan ihram '+(S?'lelaki':'wanita'),null,'ihram',['Pelajari rukun, wajib dan larangan ihram']],
+      ['Hafal lafaz niat umrah dan talbiah',null,'niat',['Pelajari miqat penerbangan Doha–Jeddah']],
+      [S?"Fahami tawaf (idtiba' dan ramal), saie dan tahallul":'Fahami tawaf, saie dan tahallul',null,'tawaf',['Pelajari tawaf, saie dan tahallul']],
+      ...(S?[]:[['Fahami hukum haid semasa umrah',null,'haid',['Pelajari pengurusan haid semasa umrah']]]),
+      [S?'Tahallul: bercukur atau bergunting':'Tahallul: gunting hujung rambut sekadar seruas jari',null,'tahallul']
+    ]),
+    G('Barang – '+N,p,S?[
+      ['2 set kain ihram',null,'ihram'],'Tali pinggang ihram (simpan pasport dan telefon)','Selipar ihram (menampakkan buku lali)','4 jubah/pakaian solat','2 pakaian kasual','6 pakaian dalam untuk selepas tahallul','Pakaian tidur','Jaket nipis untuk malam di Taif','Beg selipar'
+    ]:[
+      '4–5 jubah ringan','2 telekung','4–5 tudung sarung','Anak tudung','5–6 pasang stoking','Sarung lengan','6–8 pakaian dalam','Pakaian tidur','Kardigan/jaket nipis untuk malam di Taif','Kasut berjalan','Selipar','Tuala wanita/pantyliner','Beg selipar'
+    ]),
+    G('Beg kabin – '+N,p,S?[
+      ['Kain ihram + tali pinggang (pakai di Doha sebelum QR1248)',null,'niat',['Kain ihram dan tali pinggang dalam kabin']],'Pasport, e-tiket, visa dan sijil vaksin',['Ubat harian',null,null,['Dokumen dan ubat']],['Power bank dan pengecas',null,null,['Power bank dan pengecas']]
+    ]:[
+      ['Pakaian umrah dan selipar',null,'ihram',['Pakaian umrah isteri dan selipar']],'Pasport, e-tiket, visa dan sijil vaksin','Ubat harian dan tuala wanita','Power bank dan pengecas'
+    ])
+  ];
+}
+const SHARED=[
+  G('Tempahan & pengangkutan','bersama',[
+    ['Tiket penerbangan Trip.com (PNR 2C3S2F)',null,null,['Tiket penerbangan pergi dan balik']],
+    ['Semak ejaan nama dalam tiket sama dengan pasport',null,'passport',['Semak nama tiket dan pasport']],
+    ['Hotel Mekah 29 Jun–5 Jul (6 malam berterusan; simpan bagasi semasa ke Taif)','2027-03-31','taif',['Hotel Mekah 29 Jun–4 Jul (5 malam)','Hotel Mekah 29 Jun–5 Julai (6 malam)']],
+    ['Hotel Taif 3–4 Jul (1 malam)','2027-05-31','taif',['Hotel Taif 4–5 Jul (1 malam)']],
+    ['Hotel Madinah 5–10 Jul (5 malam)','2027-03-31',null,['Hotel Madinah 5–10 Julai (5 malam)']],
+    ['Hotel Doha 10–11 Jul (berbayar)','2027-05-31','qatar',['Hotel Doha 10–11 Julai (berbayar; tidak layak hotel percuma)']],
+    ['Insurans perjalanan 29 Jun–11 Jul','2027-05-31','insurans',['Insurans perjalanan 29 Jun–11 Julai']],
+    ['Semak tarikh buka musim umrah 1449H','2027-05-25','visa',['Semak pembukaan musim umrah selepas Haji 2027','Semak syarat visa dan mohon visa Saudi untuk dua orang']],
+    ['Kereta Jeddah → hotel Mekah 29 Jun','2027-06-15',null,['Kereta Jeddah–hotel Mekah 29 Jun']],
+    ['Mutawif untuk umrah pertama (pilihan)','2027-06-15',null,['Mutawif umrah pertama (pilihan)']],
+    ['Ziarah Mekah 1 Jul','2027-06-15',null,['Ziarah Mekah 1 Julai']],
+    ['Kereta Mekah → Taif + ziarah Taif 3 Jul','2027-06-15','taif',['Kereta Mekah → Taif + ziarah Taif 4 Jul']],
+    ['Kereta Taif → Mekah 4 Jul (berhenti di Miqat Wadi Mahram)','2027-06-15','miqattaif'],
+    ['Tiket Haramain Mekah → Madinah 5 Jul (2 orang)','2027-06-15','haramain',['Haramain Mekah–Madinah 5 Julai (2 tiket)']],
+    ['Teksi hotel Mekah → stesen Haramain, dan stesen Madinah → hotel',null,'haramain',['Teksi hotel Mekah–stesen','Teksi stesen Madinah–hotel']],
+    ['Ziarah Madinah 7 Jul','2027-06-15',null,['Ziarah Madinah 7 Julai']],
+    ['Kereta hotel Madinah → lapangan terbang 10 Jul','2027-06-15',null,['Kereta hotel Madinah–airport 10 Julai']],
+    ['Pengangkutan rumah ↔ KLIA','2027-06-20',null,['Pengangkutan rumah–KLIA dan pulang']],
+    ['Teksi Doha: lapangan terbang ↔ hotel',null,'qatar',['Teksi Doha airport–hotel dan hotel–airport']],
+    ['Simpan nombor ustaz/mutawif dan pemandu',null,null,['Simpan nombor ustaz/mutawif']]
+  ]),
+  G('Wang & komunikasi','bersama',[
+    ['Tukar SAR (sedikit tunai)','2027-06-20',null,['Tukar SAR']],
+    ['Sediakan QAR atau kad untuk Doha',null,null,['Sediakan QAR atau kad antarabangsa']],
+    ['Dana kecemasan',null,null,['Dana kecemasan']],
+    ['eSIM/roaming Saudi dan Qatar','2027-06-25',null,['eSIM/roaming Saudi dan Qatar']],
+    ['Aplikasi: Nusuk, Careem/Uber, Google Maps, Translate, Qatar Airways',null,null,['Nusuk, HHR, Uber/Careem, Google Maps, Translate, Qatar Airways']],
+    ['Muat turun peta luar talian Mekah, Taif, Madinah, Doha',null,null,['Peta luar talian']],
+    ['Nombor kecemasan dan Konsulat Malaysia Jeddah',null,null,['Nombor kecemasan']],
+    ['Daftar e-Konsular','2027-06-20','ekonsular',['Daftar e-Konsular jika berkenaan']],
+    ['Kongsi itinerari dengan keluarga',null,null,['Kongsi itinerari dengan keluarga']],
+    ['Alamat hotel dalam bahasa Arab',null,null,['Alamat hotel dalam bahasa Arab']]
+  ]),
+  G('Barang bersama','bersama',['Beg silang badan (2)','Sejadah nipis','Buku doa','Tasbih/kaunter','Gunting tahallul (bagasi daftar masuk)','Botol air','Payung UV','Kipas mudah alih','Tuala penyejuk','Pelembap, sunscreen dan lip balm tanpa pewangi','Sabun, syampu dan tisu basah tanpa pewangi','Tisu kering','Berus dan ubat gigi','Beg pakaian kotor','Sabun pencuci dan penyangkut','Paracetamol','ORS','Plaster luka dan kaki melecet','Termometer','Pelindung muka','Universal adapter','Power bank (kabin)','Kabel dan pengecas','Penimbang bagasi','Tag dan mangga bagasi','Penjejak bagasi (pilihan)','Packing cubes','Beg kabin']),
+  G('Hari berangkat – 29 Jun','bersama',[
+    ['Daftar masuk dalam talian (24 jam sebelum)','2027-06-28',null,['Daftar masuk penerbangan']],
+    ['Sahkan pemandu ke KLIA dan di Jeddah','2027-06-27',null,['Sahkan penerbangan dan pemandu']],
+    ['Potong kuku, gunting misai dan mandi sunat ihram di rumah',null,'ihram',['Mandi sunat dan persediaan ihram']],
+    ['Tiba KLIA T1 sekitar 06:00 (3 jam awal)',null,null,['Tiba KLIA sekitar 06:00']],
+    ['Doha: lelaki pakai ihram; jamak Zuhur + Asar di surau',null,'niat',['Pakai ihram sebelum penerbangan Doha–Jeddah']],
+    ['Niat umrah dalam pesawat sebelum miqat',null,'niat',['Niat sebelum melintasi miqat']],
+    ['Baca talbiah sehingga mula tawaf',null,'niat']
+  ]),
+  G('Semasa di sana','bersama',[
+    ['Simpan alamat hotel dan pastikan telefon bercas',null,null,['Simpan alamat hotel dan telefon bercas']],
+    ['Bawa air dan kekalkan hidrasi',null,null,['Bawa air dan kekalkan hidrasi']],
+    ['Semak permit Nusuk sebelum keluar',null,'permit',['Semak permit sebelum keluar']],
+    ['Tetapkan tempat bertemu jika terpisah',null,null,['Tetapkan tempat pertemuan jika terpisah']],
+    ['Elakkan panas terik 11:00–16:00 dan cukup rehat',null,null,['Elakkan panas terik dan cukup rehat']],
+    ['Sahkan pengangkutan sehari sebelum',null,null,['Sahkan pengangkutan sehari sebelum']],
+    ['Beg kecil ke Taif: ihram/pakaian umrah, ubat, pengecas, jaket (3 Jul)',null,'taif'],
+    ["Tanya ustaz: perlu Tawaf Wada' sebelum ke Taif 3 Jul?",null,'wada',["Tawaf Wada' sebelum bertolak ke Taif (4 Jul)"]],
+    ['Niat umrah di Miqat Wadi Mahram semasa pulang dari Taif (4 Jul)',null,'miqattaif'],
+    ["Tawaf Wada' sebelum ke Madinah (5 Jul)",null,'wada'],
+    ['Beli Zamzam 5 L di lapangan terbang Madinah (10 Jul)',null,'zamzam',['Semak polisi air Zamzam']],
+    ['Timbang bagasi (25 kg seorang)',null,null,['Semak berat bagasi']],
+    ['Sahkan syarat masuk Qatar',null,'qatar',['Sahkan syarat kemasukan Qatar']],
+    ['Simpan boarding pass Doha–KLIA',null,null,['Simpan boarding pass Doha–KLIA']],
+    ['Atur teksi awal pagi Doha 11 Jul',null,null,['Atur teksi awal pagi Doha']]
+  ])
+];
+function templateGroups(){return clone([...personGroups('suami'),...personGroups('isteri'),...SHARED])}
+
+/* =====================================================================
+   4. ITINERARI v2 — [tarikh, lokasi, rancangan, lokasi niat, solat]
+   ===================================================================== */
+const DAYS=[
+ ['29 Jun · Selasa','Perjalanan → Mekah',"06:00 tiba KLIA T1 · 09:30 QR845 berlepas · 11:35 tiba Doha.\n13:10 QR1248 ke Jeddah · 15:30 tiba Jeddah T1 → imigresen → kereta ke Mekah (±1.5 jam).\nDaftar masuk hotel, makan dan rehat. Umrah pertama selepas Isyak ikut slot permit Nusuk (lebih sejuk). Tahallul.",
+  "Dalam pesawat QR1248 (Doha → Jeddah) sebelum melintasi miqat. Tunggu pengumuman kru, biasanya 30–60 minit sebelum mendarat. Lelaki pakai kain ihram semasa transit di Doha.",
+  "Zuhur + Asar: jamak taqdim dan qasar di surau Lapangan Terbang Hamad sebelum naik QR1248.\nMaghrib + Isyak: jamak di hotel, atau Isyak berjemaah di Masjidil Haram sebelum umrah."],
+ ['30 Jun · Rabu','Mekah',"Rehat selepas umrah. Kenali laluan hotel–masjid, pintu masuk dan tempat bertemu jika terpisah. Tawaf sunat jika larat.",
+  '',"Subuh berjemaah di Masjidil Haram (tiba 30–45 minit awal).\nZuhur dan Asar di hotel atau masjid berhampiran jika terik.\nMaghrib hingga Isyak di Masjidil Haram (baca al-Quran sementara menunggu)."],
+ ['1 Jul · Khamis','Mekah',"Ziarah selepas Subuh: Jabal Thur, Arafah dan Jabal Rahmah, Muzdalifah, Mina, Jabal Nur (dilihat dari bawah). Pulang sebelum Zuhur.\nMalam Jumaat: perbanyakkan selawat dan doa.",
+  '',"Subuh di Masjidil Haram, kemudian terus ziarah.\nZuhur di hotel. Asar, Maghrib dan Isyak di Masjidil Haram."],
+ ['2 Jul · Jumaat','Mekah',"Mandi sunat Jumaat. Fokus ibadah. Tawaf sunat selepas Asar atau lewat malam ketika kurang sesak.\nMalam: kemas beg kecil untuk Taif. Bagasi besar kekal di bilik hotel Mekah.",
+  '',"Solat Jumaat: masuk masjid sebelum 10:30 kerana pintu ditutup apabila penuh. Bawa air dan sejadah nipis.\nMaghrib dan Isyak di Masjidil Haram."],
+ ['3 Jul · Sabtu','Mekah → Taif',"Subuh di Masjidil Haram. Tawaf Wada' jika disahkan perlu oleh ustaz. Sarapan, kemudian bertolak ke Taif sekitar 09:00 dengan beg kecil sahaja, melalui jalan Al-Hada (±90 km, 1.5–2 jam).\nZiarah Taif: Masjid Abdullah bin Abbas, Masjid Addas, Souq Taif. Petang: pemandangan Al-Hada atau Al-Shafa, kereta kabel (jika beroperasi).\nBermalam di Taif (cuaca lebih sejuk). Bilik hotel Mekah dikekalkan.",
+  "Tiada. Tidak perlu berihram semasa keluar ke Taif.",
+  "Subuh di Masjidil Haram.\nZuhur + Asar: jamak (dan qasar sebagai musafir) di Masjid Abdullah bin Abbas.\nMaghrib + Isyak di masjid berhampiran hotel Taif."],
+ ['4 Jul · Ahad','Taif → Mekah (umrah kedua)',"Pagi yang sejuk: ziarah atau rehat di Taif. Sebelum check-out: potong kuku, mandi sunat ihram, lelaki pakai kain ihram.\nSelepas Zuhur bertolak ke Mekah dan BERHENTI di Masjid Miqat Wadi Mahram: solat sunat ihram, niat umrah, talbiah.\nTiba di hotel Mekah sekitar 16:00 dan berehat dalam keadaan ihram. Umrah selepas Isyak ikut slot permit Nusuk. Tahallul.",
+  "Masjid Miqat Wadi Mahram, di jalan Al-Hada (±15 km dari pusat Taif, ±76 km dari Masjidil Haram). Jika pemandu ikut lebuh raya As-Sayl: Masjid Miqat Qarnul Manazil (As-Sayl Al-Kabir).",
+  "Subuh berjemaah di masjid berhampiran hotel Taif.\nZuhur + Asar: jamak taqdim dan qasar di Taif sebelum bertolak (atau di masjid miqat).\nMaghrib dan Isyak berjemaah di Masjidil Haram, kemudian terus umrah."],
+ ['5 Jul · Isnin','Mekah → Madinah',"Subuh terakhir di Masjidil Haram, kemudian Tawaf Wada'. Sarapan dan check-out.\nTeksi ke stesen Haramain Mekah (Rusaifah) dan tiba 45–60 minit sebelum tren. Tren lewat pagi, kira-kira 2 jam 15 minit ke Madinah.\nTeksi dari stesen ke hotel Madinah, daftar masuk, kemudian ke Masjid Nabawi.",
+  '',"Subuh di Masjidil Haram, kemudian Tawaf Wada'.\nZuhur + Asar: jamak takhir dan qasar di hotel Madinah, atau Asar berjemaah di Masjid Nabawi jika sempat.\nMaghrib dan Isyak berjemaah di Masjid Nabawi."],
+ ['6 Jul · Selasa','Madinah',"Ziarah makam Rasulullah ﷺ, Abu Bakar dan Umar (beri salam). Raudhah ikut slot Nusuk masing-masing (slot lelaki dan wanita berbeza).",
+  '',"Solat lima waktu berjemaah di Masjid Nabawi."],
+ ['7 Jul · Rabu','Madinah',"Ziarah selepas Subuh: Masjid Quba (berwuduk dari hotel, solat sunat 2 rakaat), Jabal Uhud dan makam syuhada, Masjid Qiblatain, kawasan Khandaq. Pulang sebelum Zuhur.",
+  '',"Subuh di Masjid Nabawi, kemudian ziarah.\nZuhur hingga Isyak di Masjid Nabawi."],
+ ['8 Jul · Khamis','Madinah',"Pagi: lelaki boleh ziarah Baqi' selepas Subuh. Muzium sirah (jika dibuka), pasar kurma. Petang: ibadah dan rehat.",
+  '',"Solat lima waktu di Masjid Nabawi. Malam Jumaat: perbanyakkan selawat."],
+ ['9 Jul · Jumaat','Madinah',"Mandi sunat Jumaat. Ziarah wada' (salam terakhir kepada Rasulullah ﷺ). Kemas bagasi dan timbang (25 kg seorang).",
+  '',"Solat Jumaat di Masjid Nabawi: masuk awal sebelum 10:30.\nMaghrib dan Isyak terakhir di Masjid Nabawi."],
+ ['10 Jul · Sabtu','Madinah → Doha',"Subuh terakhir di Masjid Nabawi. 06:30 check-out · 07:30 tiba di lapangan terbang Madinah (3 jam awal).\nBeli air Zamzam 5 L di kaunter rasmi dan daftarkan sebagai barang berasingan.\n11:25 QR1179 berlepas · 13:40 tiba Doha → hotel berbayar. Lawatan ikut tab Transit Doha.",
+  '',"Subuh di Masjid Nabawi.\nZuhur + Asar: jamak takhir dan qasar di hotel Doha.\nMaghrib + Isyak: jamak di Doha (Souq Waqif mempunyai masjid berhampiran)."],
+ ['11 Jul · Ahad','Doha → Malaysia',"04:15 check-out · 05:00 tiba lapangan terbang · 08:05 QR4993/MH165 berlepas · 21:00 tiba KLIA T1.",
+  '',"Subuh di surau Lapangan Terbang Hamad sebelum berlepas.\nSolat dalam pesawat atau jamak ikut keadaan."]
+];
+const DOHA=[['13:40','Tiba di Doha'],['13:40–15:30','Imigresen, teksi dan hotel berbayar'],['15:30–17:00','Mandi, solat dan berehat'],['17:00','Katara Cultural Village (pilihan jika tidak terlalu panas)'],['18:15','Mina District'],['19:00','Doha Corniche'],['19:45','Souq Waqif dan makan malam'],['21:30','Kembali ke hotel'],['11 Julai 04:15','Check-out'],['05:00','Tiba lapangan terbang'],['08:05','Berlepas ke KLIA']];
+const HOTELS2=[{name:'Mekah',from:'2027-06-29',to:'2027-07-05',hotel:'',ref:'Bilik dikekalkan 3–4 Jul (bagasi disimpan semasa ke Taif).'},{name:'Taif',from:'2027-07-03',to:'2027-07-04',hotel:'',ref:''},{name:'Madinah',from:'2027-07-05',to:'2027-07-10',hotel:'',ref:''},{name:'Doha (berbayar)',from:'2027-07-10',to:'2027-07-11',hotel:'',ref:''}];
+const TICKET_NOTE='Trip.com 1433817164429398 · PNR 2C3S2F · dibayar 2 Dis 2026.\nHarga RM6,368.00 sebelum tolakan Trip Coins (−RM112.38). Jumlah resit: RM6,255.62 untuk 2 orang.';
+const FLIGHTS2=`Trip.com 1433817164429398 · PNR 2C3S2F
+Rosli: e-tiket 157-7597436314 / 157-7597436315
+Nabilah: e-tiket 157-7597436316 / 157-7597436317
+
+29 Jun: KUL T1 09:30 → DOH 11:35 | QR845
+DOH 13:10 → JED T1 15:30 | QR1248
+Transit 1j 35m; bagasi terus ke Jeddah.
+10 Julai: MED 11:25 → DOH 13:40 | QR1179
+11 Julai: DOH 08:05 → KUL T1 21:00 | QR4993 / MH165
+Transit 18j 25m; bagasi terus ke KLIA.
+
+Bagasi seorang: daftar masuk 25 kg · kabin 1 beg (50×37×25 cm) + 1 barang peribadi, jumlah kabin maks 7 kg.
+Tiba di KLIA dan lapangan terbang Madinah 3 jam sebelum berlepas.`;
+const TIMELINE2=`Dis 2026–Jan 2027: semak pasport (mesti sah melebihi 29 Dis 2027), bajet.
+Feb 2027: daftar akaun Nusuk kedua-dua orang.
+Feb–Mac: kursus umrah, latihan berjalan, tempah hotel Mekah dan Madinah (pilih yang boleh dibatalkan).
+Apr–Mei: pemeriksaan kesihatan, vaksin meningokokal ACYW (paling lewat 19 Jun), bincang pengurusan haid, insurans, hotel Taif (3–4 Jul) dan Doha.
+Akhir Mei: semak tarikh buka musim umrah 1449H.
+1–12 Jun: mohon visa (mesti masuk dalam 30 hari selepas visa dikeluarkan).
+Selepas visa lulus: permit umrah (29 Jun dan 4 Jul) dan Raudhah di Nusuk, tiket Haramain 5 Jul, kereta Taif, tukar SAR.
+16–28 Jun: eSIM, kemas bagasi, daftar masuk dalam talian.`;
+const TIMELINE_V2=`Dis 2026–Jan 2027: semak pasport (mesti sah melebihi 29 Dis 2027), bajet.
+Feb 2027: daftar akaun Nusuk kedua-dua orang.
+Feb–Mac: kursus umrah, latihan berjalan, tempah hotel Mekah dan Madinah (pilih yang boleh dibatalkan).
+Apr–Mei: pemeriksaan kesihatan, vaksin meningokokal ACYW (paling lewat 19 Jun), bincang pengurusan haid, insurans, hotel Taif dan Doha.
+Akhir Mei: semak tarikh buka musim umrah 1449H.
+1–12 Jun: mohon visa (mesti masuk dalam 30 hari selepas visa dikeluarkan).
+Selepas visa lulus: permit umrah dan Raudhah di Nusuk, pengangkutan, tukar SAR.
+16–28 Jun: eSIM, kemas bagasi, daftar masuk dalam talian.`;
+const BUDGET2=[['Tiket penerbangan (Trip.com, 2 orang)',0,1],['Hotel Mekah (6 malam berterusan)',350,6],['Hotel Taif (1 malam)',350,1],['Hotel Madinah',300,5],['Visa Saudi',600,2],['Vaksin',180,2],['Insurans',150,2],['Kereta Jeddah–Mekah',300,1],['Kereta Mekah–Taif + ziarah Taif (3 Jul)',400,1],['Kereta Taif–Mekah melalui miqat (4 Jul)',400,1],['Haramain Mekah–Madinah (ekonomi)',165,2],['Teksi ke/dari stesen Haramain',110,1],['Pengangkutan Saudi (teksi)',300,1],['Ziarah Mekah',300,1],['Ziarah Madinah',250,1],['Makan Saudi (berdua sehari)',100,12],['eSIM/roaming',80,2],['Kelengkapan',500,1],['Hotel Doha',200,1],['Doha airport–hotel',50,1],['Lawatan Doha',120,1],['Doha hotel–airport',50,1],['Makan malam Doha',100,1],['Sarapan Doha',40,1],['Cenderamata Doha',100,1],['Cenderamata Saudi',500,1],['Dana kecemasan',1000,1],['Mutawif persendirian (pilihan)',0,1],['Pengangkutan rumah–KLIA pergi balik (isi anggaran)',0,1],['Dobi (isi anggaran jika perlu)',0,1],['Air Zamzam (isi anggaran jika perlu)',0,1]];
+
+function buildInitial(){
+  return {v:3,title:'29 Jun – 11 Julai 2027',groups:templateGroups().map(g=>({...g,items:g.items.map(({was,...x})=>({...x,done:x.t.startsWith('Tiket penerbangan Trip.com')}))})),
+    days:DAYS.map(([date,place,plan,niat,solat])=>({date,place,plan,niat,solat,done:false})),
+    doha:DOHA.map(([time,plan])=>({time,plan,done:false})),
+    budget:BUDGET2.map(([name,rate,qty])=>{const t=name.startsWith('Tiket penerbangan');return {name,rate,qty,actual:t?'6255.62':'',paid:t,paidAmount:t?'6255.62':'',date:t?'2026-12-02':'',note:t?TICKET_NOTE:name.startsWith('Air Zamzam')?'Beli di kaunter rasmi lapangan terbang Madinah; maks 5 L seorang.':''}}),
+    hotels:clone(HOTELS2),flights:FLIGHTS2,notes:'',timeline:TIMELINE2,
+    profiles:[{role:'Isteri',name:PEOPLE.isteri.name,eticket:PEOPLE.isteri.tik},{role:'Suami',name:PEOPLE.suami.name,eticket:PEOPLE.suami.tik}]};
+}
+
+/* =====================================================================
+   5. KEADAAN & PEMBANTU
+   ===================================================================== */
+const KEY='umrah2027-v1',WHO_KEY='umrah2027-who',PRE_KEY='umrah2027-sebelum-v2';
+const SHEET_URL='https://docs.google.com/spreadsheets/d/10LendSqti_ELm9O01kaFQ9MFBFJ4KajUmfXiHzzaXqE/edit';
+function clone(o){return JSON.parse(JSON.stringify(o))}
+const initial=buildInitial();
+let data;try{data=JSON.parse(localStorage.getItem(KEY))||clone(initial)}catch(e){data=clone(initial)}
+let who=null;try{who=localStorage.getItem(WHO_KEY)}catch(e){}
+if(!PEOPLE[who])who=null;
+let tab='home',sub=null,jtab='days',filter='all',query='',listWho=who||'suami',ed=null,storageOK=true;
+const openGroups=new Set(),openP=new Set();
+const cloud={ready:false,busy:false,timer:null,rev:null,saved:null,state:'loading',msg:'Memuatkan pangkalan data…'};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const rm=n=>'RM '+Number(n||0).toLocaleString('en-MY',{minimumFractionDigits:2,maximumFractionDigits:2});
+const rm0=n=>'RM '+Math.round(Number(n||0)).toLocaleString('en-MY');
+const toDate=s=>{if(!s)return null;const d=new Date(String(s)+'T00:00:00');return isNaN(d)?null:d};
+const fmtD=s=>{const d=toDate(s);return d?d.toLocaleDateString('ms-MY',{day:'numeric',month:'short',year:'numeric'}):esc(s||'—')};
+const nights=x=>{const a=toDate(x.from),b=toDate(x.to);return a&&b?Math.max(0,Math.round((b-a)/864e5)):0};
+const tripStart=()=>toDate(data.hotels[0]&&data.hotels[0].from)||new Date('2027-06-29T00:00:00');
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const daysTo=s=>{const d=toDate(s);return d?Math.round((d-today())/864e5):null};
+const norm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const MON=['Jan','Feb','Mac','Apr','Mei','Jun','Jul','Ogo','Sep','Okt','Nov','Dis'];
+
+const I={
+home:'<path d="M3.5 10.5 12 3.5l8.5 7V19a1.5 1.5 0 0 1-1.5 1.5h-4.5v-6h-5v6H5A1.5 1.5 0 0 1 3.5 19z"/>',
+list:'<path d="M10 6.5h10M10 12h10M10 17.5h10"/><path d="m3.5 6.5 1.5 1.5 2.5-3M3.5 12l1.5 1.5 2.5-3M3.5 17.5 5 19l2.5-3"/>',
+cal:'<rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
+wallet:'<path d="M18 7.5V6a2 2 0 0 0-2-2H5.5a2 2 0 0 0 0 4H19a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 19 20H5.5a2 2 0 0 1-2-2V6"/><circle cx="16.5" cy="14" r="1.2"/>',
+more:'<circle cx="5.5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="18.5" cy="12" r="1.5"/>',
+book:'<path d="M12 6.5C10 5 7 4.5 3.5 5v13.5C7 18 10 18.5 12 20c2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5V20"/>',
+edit:'<path d="M4 20h4.5L19.5 9a2.1 2.1 0 0 0-3-3L5.5 17v3"/><path d="m14.5 8 3 3"/>',
+plus:'<path d="M12 5v14M5 12h14"/>',
+chev:'<path d="m9 6 6 6-6 6"/>',
+down:'<path d="m6 9 6 6 6-6"/>',
+back:'<path d="m15 6-6 6 6 6"/>',
+check:'<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+search:'<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.3-4.3"/>',
+bed:'<path d="M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11.5" r="2"/>',
+user:'<circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/>',
+plane:'<path d="M3 13.5 21 4l-4.5 16.5-4.5-6z"/><path d="M12 14.5 21 4"/>',
+cloud:'<path d="M7 18.5a4.5 4.5 0 0 1-.7-9A6 6 0 0 1 17.8 10a4.2 4.2 0 0 1-.3 8.5z"/>',
+link:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+up:'<path d="m6 15 6-6 6 6"/>',
+ext:'<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
+pin:'<path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
+clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>',
+info:'<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.8v.2"/>'
+};
+const icon=(n,s=22)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
+const av=w=>`<span class="av ${w}">${w==='bersama'?'B':PEOPLE[w].ini}</span>`;
+
+/* =====================================================================
+   6. MIGRASI DATA
+   ===================================================================== */
+const V1_FLIGHTS='29 Jun: KUL 09:30 → DOH 11:35 | QR845\nDOH 13:10 → JED 15:30 | QR1248\nTransit 1j 35m; bagasi terus ke Jeddah.\n10 Julai: MED 11:25 → DOH 13:40 | QR1179\n11 Julai: DOH 08:05 → KUL 21:00 | QR4993 / MH165\nTransit 18j 25m; bagasi terus ke KLIA.';
+function entered(v){return v!==''&&v!==null&&v!==undefined}
+const unpaidB=b=>!b.paid&&!entered(b.paidAmount)&&!entered(b.actual);
+// Bina semula senarai daripada templat terkini, bawa status/catatan/tarikh lama.
+// fromV1: hanya simpan item lama yang ditanda atau ada catatan. v2+: simpan semua item tambahan sendiri.
+const DROP_V2=new Set(['Kereta Taif → Madinah 5 Jul (atau penerbangan TIF–MED)'].map(norm));
+function rebuildGroups(fromV1){
+  const old=Array.isArray(data.groups)?data.groups:[];
+  const byText=new Map();old.forEach(g=>(g.items||[]).forEach(x=>{if(!byText.has(norm(x.t)))byText.set(norm(x.t),x)}));
+  const used=new Set();
+  const fresh=templateGroups();
+  fresh.forEach(g=>g.items.forEach(x=>{
+    const keys=[x.t,...(x.was||[])].map(norm);
+    for(const k of keys){const o=byText.get(k);if(o&&!used.has(o)){x.done=!!o.done;if(o.note)x.note=o.note;if(!fromV1&&o.due&&k===norm(x.t))x.due=o.due;used.add(o);break}}
+    delete x.was;
+  }));
+  const tpl=new Set(fresh.flatMap(g=>g.items.map(x=>norm(x.t))));
+  const left=[];
+  old.forEach(g=>(g.items||[]).forEach(x=>{
+    if(used.has(x)||tpl.has(norm(x.t)))return;
+    if(fromV1){if(x.done||x.note)left.push({g:{name:'Item lama – semak semula',who:'bersama'},x:{t:x.t,done:!!x.done,note:(x.note?x.note+'\n':'')+'(dari kategori lama: '+g.name+')'}})}
+    else if(!DROP_V2.has(norm(x.t))||x.done||x.note)left.push({g,x});
+  }));
+  left.forEach(({g,x})=>{let t=fresh.find(f=>f.name===g.name&&f.who===(g.who||'bersama'));if(!t){t={name:g.name,who:g.who||'bersama',items:[]};fresh.push(t)}t.items.push(x)});
+  data.groups=fresh;
+}
+function mergeDays(){
+  const old=Array.isArray(data.days)?data.days:[];
+  data.days=DAYS.map(([date,place,plan,niat,solat])=>{const o=old.find(d=>norm(d.date)===norm(date));return {date,place,plan,niat,solat,done:!!(o&&o.done)}});
+}
+function mergeHotels(){
+  const oh=Array.isArray(data.hotels)?data.hotels:[];
+  const findH=n=>oh.find(h=>String(h.name||'').toLowerCase().startsWith(n));
+  const fresh=HOTELS2.map(h=>{const o=findH(h.name.toLowerCase().split(' ')[0]);return o?{...h,hotel:o.hotel||'',ref:o.ref||h.ref}:{...h}});
+  oh.forEach(h=>{if(!fresh.some(f=>f.name.toLowerCase().split(' ')[0]===String(h.name||'').toLowerCase().split(' ')[0]))fresh.push(h)});
+  data.hotels=fresh;
+}
+function migrateV3(){
+  if(data.v>=3)return;
+  try{localStorage.setItem(PRE_KEY.replace('v2','v3'),JSON.stringify(data))}catch(e){}
+  rebuildGroups(false);mergeDays();mergeHotels();
+  const B=data.budget;const fb=n=>B.findIndex(b=>String(b.name||'').startsWith(n));
+  const unpaid=b=>!b.paid&&!entered(b.paidAmount)&&!entered(b.actual);
+  let i=fb('Hotel Mekah');if(i>=0&&String(B[i].qty)==='5'){B[i].qty=6;B[i].name='Hotel Mekah (6 malam berterusan)'}
+  i=fb('Kereta Mekah–Taif');if(i>=0&&unpaid(B[i])){B[i].name='Kereta Mekah–Taif + ziarah Taif (3 Jul)';if(String(B[i].rate)==='450')B[i].rate=400}
+  i=fb('Kereta Taif–Madinah');
+  if(i>=0&&unpaid(B[i]))B[i]={...B[i],name:'Kereta Taif–Mekah melalui miqat (4 Jul)',rate:400,qty:1,note:'Berhenti di Masjid Miqat Wadi Mahram untuk niat umrah.'};
+  else if(fb('Kereta Taif–Mekah')<0){const j=fb('Kereta Mekah–Taif');B.splice(j>=0?j+1:B.length,0,{name:'Kereta Taif–Mekah melalui miqat (4 Jul)',rate:400,qty:1,actual:'',paid:false,paidAmount:'',date:'',note:'Berhenti di Masjid Miqat Wadi Mahram untuk niat umrah.'})}
+  if(fb('Haramain')<0){const j=fb('Kereta Taif–Mekah');B.splice(j>=0?j+1:B.length,0,{name:'Haramain Mekah–Madinah (ekonomi)',rate:165,qty:2,actual:'',paid:false,paidAmount:'',date:'',note:'Kira-kira SAR 120–150 seorang. Tempah di sar.hhr.sa.'},{name:'Teksi ke/dari stesen Haramain',rate:110,qty:1,actual:'',paid:false,paidAmount:'',date:'',note:''})}
+  i=fb("Pengangkutan Saudi (teksi, Tan");if(i>=0)B[i].name='Pengangkutan Saudi (teksi)';
+  if(data.timeline===TIMELINE_V2)data.timeline=TIMELINE2;
+  data.v=3;
+}
+function migrateV2(){
+  if(data.v>=2)return;
+  try{localStorage.setItem(PRE_KEY,JSON.stringify(data))}catch(e){}
+  rebuildGroups(true);
+  data.days=[];mergeDays();mergeHotels();
+  // bajet
+  const B=data.budget=Array.isArray(data.budget)?data.budget:[];
+  const fb=n=>B.findIndex(b=>String(b.name||'').startsWith(n));
+  let i=fb('Tiket penerbangan');
+  if(i>=0){const b=B[i];b.name='Tiket penerbangan (Trip.com, 2 orang)';if(!entered(b.actual))b.actual='6255.62';if(!entered(b.paidAmount))b.paidAmount='6255.62';b.paid=true;if(!b.date)b.date='2026-12-02';if(!b.note)b.note=TICKET_NOTE}
+  if(fb('Hotel Taif')<0){const j=fb('Hotel Madinah');B.splice(j>=0?j:B.length,0,{name:'Hotel Taif (1 malam)',rate:350,qty:1,actual:'',paid:false,paidAmount:'',date:'',note:''})}
+  i=fb('Haramain');if(i>=0&&unpaidB(B[i])){B[i]={...B[i],name:'Haramain Mekah–Madinah (ekonomi)',rate:165,qty:2,note:'Kira-kira SAR 120–150 seorang. Tempah di sar.hhr.sa.'}}
+  if(fb('Kereta Mekah–Taif')<0){const j=fb('Haramain');B.splice(j>=0?j:B.length,0,{name:'Kereta Mekah–Taif + ziarah Taif (3 Jul)',rate:400,qty:1,actual:'',paid:false,paidAmount:'',date:'',note:''})}
+  i=fb('Air Zamzam');if(i>=0&&!B[i].note)B[i].note='Beli di kaunter rasmi lapangan terbang Madinah; maks 5 L seorang.';
+  // maklumat
+  data.flights=(!data.flights||data.flights===V1_FLIGHTS)?FLIGHTS2:FLIGHTS2+'\n\n— Catatan lama —\n'+data.flights;
+  if(!data.timeline||data.timeline.startsWith('Dis 2026–Jan 2027: hotel fleksibel'))data.timeline=TIMELINE2;
+  data.v=3; // terus ke versi terkini
+  if(fb('Hotel Mekah')>=0){const b=B[fb('Hotel Mekah')];if(String(b.qty)==='6')b.name='Hotel Mekah (6 malam berterusan)'}
+  if(fb('Kereta Taif–Mekah')<0){const j=fb('Kereta Mekah–Taif');B.splice(j+1,0,{name:'Kereta Taif–Mekah melalui miqat (4 Jul)',rate:400,qty:1,actual:'',paid:false,paidAmount:'',date:'',note:'Berhenti di Masjid Miqat Wadi Mahram untuk niat umrah.'})}
+  if(fb('Teksi ke/dari stesen')<0){const j=fb('Haramain');B.splice(j>=0?j+1:B.length,0,{name:'Teksi ke/dari stesen Haramain',rate:110,qty:1,actual:'',paid:false,paidAmount:'',date:'',note:''})}
+}
+function migrate(){
+  for(const k of ['groups','days','doha','budget','hotels'])if(!Array.isArray(data[k]))data[k]=clone(initial[k]);
+  migrateV2();migrateV3();
+  for(const g of data.groups){if(!Array.isArray(g.items))g.items=[];if(!g.who)g.who='bersama'}
+  for(const b of data.budget){if(String(b.name||'').startsWith('Tiket penerbangan'))b.paid=true;if(b.paidAmount===undefined)b.paidAmount=b.paid&&b.actual!==''?b.actual:'';b.date??='';b.note??='';}
+  if(!Array.isArray(data.profiles))data.profiles=[{role:'Isteri'},{role:'Suami'}];
+  for(const p of data.profiles){const k=/isteri/i.test(p.role||'')?'isteri':/suami/i.test(p.role||'')?'suami':null;if(k){if(!p.name)p.name=PEOPLE[k].name;if(!p.eticket)p.eticket=PEOPLE[k].tik}}
+  for(const k of ['title','flights','notes','timeline'])data[k]??='';
+}
+migrate();
+
+/* =====================================================================
+   7. SIMPAN & KEWANGAN
+   ===================================================================== */
+function save(){
+  const snap=JSON.stringify(data);
+  try{localStorage.setItem(KEY,snap);storageOK=true}catch(e){storageOK=false}
+  if(snap===cloud.saved)return;
+  setMeta({dirty:true});
+  if(cloud.ready){clearTimeout(cloud.timer);cloud.timer=setTimeout(pushCloud,800);setCloud('dirty','Perubahan belum disegerakkan…')}
+  else if(cloud.state!=='loading'&&cloud.state!=='saving')setCloud('dirty','Perubahan disimpan pada telefon ini dan akan dihantar ke Google Sheet apabila ada internet.');
+}
+const mine=g=>g.who===who||g.who==='bersama';
+function progress(f=mine){const a=data.groups.filter(f).flatMap(g=>g.items);return [a.filter(x=>x.done).length,a.length]}
+function estimate(b){return (+b.rate||0)*(+b.qty||0)}
+function paidValue(b){return entered(b.paidAmount)?Math.max(0,+b.paidAmount||0):b.paid&&entered(b.actual)?Math.max(0,+b.actual||0):0}
+function unknown(b){return b.paid&&!entered(b.actual)&&!entered(b.paidAmount)}
+function projected(b){return b.paid&&!unknown(b)?Math.max(paidValue(b),entered(b.actual)?+b.actual||0:0):Math.max(paidValue(b),entered(b.actual)?+b.actual||0:estimate(b))}
+function remaining(b){return b.paid?0:Math.max(0,projected(b)-paidValue(b))}
+function money(){const a=data.budget,sum=f=>a.reduce((s,b)=>s+f(b),0);return {est:sum(estimate),P:sum(projected),pd:sum(paidValue),rem:sum(remaining),u:a.filter(unknown).length}}
+function bStatus(b){return unknown(b)?['Amaun belum diisi','warn']:b.paid?['Selesai','ok']:paidValue(b)>0?['Bayaran separa','part']:['Belum bayar','todo']}
+
+function dueInfo(x){
+  if(!x.due)return null;const n=daysTo(x.due);if(n===null)return null;
+  const cls=x.done?'':n<0?'late':n<=30?'soon':'';
+  const lbl=x.done?'Selesai':n<0?`lewat ${-n} hari`:n===0?'hari ini':`${n} hari lagi`;
+  return {n,cls,lbl};
+}
+function dueChip(x){const d=dueInfo(x);if(!d)return '';const dt=toDate(x.due);return `<span class="due ${d.cls}">${icon('bell',13)} ${dt.getDate()} ${MON[dt.getMonth()]} ${dt.getFullYear()} · ${d.lbl}</span>`}
+
+/* =====================================================================
+   8. PAPARAN
+   ===================================================================== */
+const TABS=[['home','Utama','home'],['list','Senarai','list'],['plan','Jadual','cal'],['guide','Panduan','book'],['budget','Bajet','wallet'],['more','Lagi','more']];
+const SUBS={hotels:['Tempahan hotel','bed','Mekah, Taif, Madinah, Doha'],profiles:['Profil perjalanan','user','Nama, pasport (disamarkan), e-tiket'],info:['Penerbangan & nota','plane','Penerbangan, garis masa, nota peribadi'],links:['Pautan rasmi','link','Visa, Nusuk, vaksin, Zamzam, Qatar'],sync:['Penyegerakan & sandaran','cloud','Google Sheet, eksport, import']};
+
+function render(){
+  $('nav').innerHTML=TABS.map(([k,l,ic])=>`<button class="${tab===k?'on':''}" data-act="tab" data-t="${k}" aria-label="${l}">${icon(ic,22)}${l}</button>`).join('');
+  const T={home:'Umrah DIY 2027',list:'Senarai semak',plan:'Jadual perjalanan',guide:'Panduan umrah',budget:'Bajet & bayaran',more:sub?SUBS[sub][0]:'Lagi'};
+  $('eyebrow').textContent=tab==='home'?'Perjalanan berdua':'Umrah DIY 2027';
+  $('h1').textContent=T[tab];
+  $('sub').textContent=tab==='home'?(data.title||'')+' · Mekah · Taif · Madinah · Doha':(data.title||'');
+  $('me').innerHTML=who?`${av(who)}${esc(PEOPLE[who].short)} · tukar`:'Pilih nama';
+  $('view').innerHTML={home:vHome,list:vList,plan:vPlan,guide:vGuide,budget:vBudget,more:vMore}[tab]();
+  if(tab==='list')renderList();
+  renderPill();renderWelcome();
+}
+function refresh(){tab==='list'?renderList():render()}
+
+function itemRow(x,i,j,cat){
+  const g=x.k&&GUIDE[x.k];
+  return `<div class="item ${x.done?'done':''}" data-act="toggle" data-i="${i}" data-j="${j}" role="checkbox" aria-checked="${!!x.done}">
+    <span class="chk">${icon('check',16)}</span>
+    <div class="txt">${cat?`<div class="cat">${esc(cat)}</div>`:''}<div class="tt">${esc(x.t)}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}
+      ${(x.due||g)?`<div class="badges">${dueChip(x)}${g?`<button class="gchip" data-act="editItem" data-i="${i}" data-j="${j}">${icon('info',13)} Cara & pautan</button>`:''}</div>`:''}</div>
+    <button class="ibtn" data-act="editItem" data-i="${i}" data-j="${j}" aria-label="Sunting">${icon('edit',18)}</button></div>`;
+}
+function stayRow(x,i){
+  return `<div class="stay" data-act="editHotel" data-i="${i}"><div class="nights"><b>${nights(x)}</b><span>malam</span></div>
+    <div class="grow"><b>${esc(x.name)}</b><div class="mut sm">${fmtD(x.from)} – ${fmtD(x.to)}</div>${x.hotel?`<div class="sm">${esc(x.hotel)}</div>`:'<div class="sm" style="color:var(--gold)">Hotel belum diisi</div>'}</div>${icon('chev',18)}</div>`;
+}
+function whoPicker(){
+  return `<div class="who">${['suami','isteri'].map(k=>`<button class="pbtn ${who===k?'on':''}" data-act="setWho" data-w="${k}">${av(k)}<b>${PEOPLE[k].name}</b><small>${PEOPLE[k].role}</small></button>`).join('')}</div>`;
+}
+function reminders(limit){
+  const r=[];data.groups.forEach((g,i)=>{if(!mine(g))return;g.items.forEach((x,j)=>{if(!x.done&&x.due&&toDate(x.due))r.push({x,i,j,g})})});
+  r.sort((a,b)=>a.x.due.localeCompare(b.x.due));
+  return r.slice(0,limit);
+}
+function remRow({x,i,j,g}){
+  const d=dueInfo(x),dt=toDate(x.due);
+  return `<div class="rem" data-act="editItem" data-i="${i}" data-j="${j}"><div class="dbox ${d.cls}"><b>${dt.getDate()}</b><span>${MON[dt.getMonth()]} ${String(dt.getFullYear()).slice(2)}</span></div>
+    <div class="grow"><div class="t">${esc(x.t)}</div><div class="sm mut">${g.who==='bersama'?'Bersama':PEOPLE[g.who].short} · ${d.lbl}${x.k?' · ada panduan':''}</div></div>${icon('chev',18)}</div>`;
+}
+
+function vHome(){
+  if(!who)return `<div class="card"><h3 style="margin:0 0 12px;font-family:var(--fd)">Siapa yang sedang guna?</h3>${whoPicker()}</div>`;
+  const [n,N]=progress(),pct=N?n/N:0,C=2*Math.PI*34;
+  const d=Math.ceil((tripStart()-Date.now())/864e5);
+  const cd=d>0?`<div class="big">${d}</div><div class="cap">hari lagi ke Tanah Suci</div>`
+    :d>-13?`<div class="big word">Bismillah</div><div class="cap">Sedang dalam perjalanan</div>`
+    :`<div class="big word">Alhamdulillah</div><div class="cap">Perjalanan selesai</div>`;
+  const m=money();
+  const rem=reminders(6);
+  const next=[];data.groups.forEach((g,i)=>{if(!mine(g))return;g.items.forEach((x,j)=>{if(!x.done&&!x.due&&next.length<4)next.push(itemRow(x,i,j,g.name))})});
+  return `
+  <div class="card">${whoPicker()}</div>
+  <div class="card hero-card">
+    <div>${cd}<div class="cap2">${esc(data.title)}</div></div>
+    <div class="ring"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" class="rb"/><circle cx="40" cy="40" r="34" class="rf" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-pct)}"/></svg>
+      <div class="rl"><b>${Math.round(pct*100)}%</b><span>${n}/${N} siap</span></div></div>
+  </div>
+  <div class="sec"><h2>Peringatan</h2><button class="link" data-act="listDue">Semua ${icon('chev',16)}</button></div>
+  <div class="card list">${rem.map(remRow).join('')||'<p class="empty">Tiada peringatan tertunggak.</p>'}</div>
+  <div class="sec"><h2>Perlu dibuat</h2><button class="link" data-act="tab" data-t="list">Senarai ${icon('chev',16)}</button></div>
+  <div class="card list">${next.join('')||'<p class="empty">Semua selesai. Alhamdulillah!</p>'}</div>
+  <div class="sec"><h2>Kewangan</h2><button class="link" data-act="tab" data-t="budget">Butiran ${icon('chev',16)}</button></div>
+  <div class="card" data-act="tab" data-t="budget" style="cursor:pointer">
+    <div class="stats"><div class="stat"><small>Unjuran</small><b>${rm0(m.P)}</b></div><div class="stat"><small>Dibayar</small><b>${rm0(m.pd)}</b></div><div class="stat"><small>Baki</small><b>${rm0(m.rem)}</b></div></div>
+    <div class="bar"><span style="width:${m.P?Math.min(100,m.pd/m.P*100):0}%"></span></div>
+  </div>
+  <div class="sec"><h2>Penginapan</h2><button class="link" data-act="sub" data-s="hotels">Urus ${icon('chev',16)}</button></div>
+  <div class="card list">${data.hotels.map(stayRow).join('')}</div>
+  <div class="sec"><h2>Penerbangan</h2><button class="link" data-act="editText" data-k="flights">Sunting</button></div>
+  <div class="card ticket"><p class="pre">${esc(data.flights)||'Belum diisi.'}</p></div>
+  <div class="notice">Syarat visa, vaksin, Nusuk dan harga 2027 perlu disahkan semula apabila hampir tarikh. Tarikh peringatan ialah cadangan dan boleh diubah dengan menyunting item.</div>`;
+}
+
+function vList(){
+  const cnt=w=>{const a=data.groups.filter(g=>g.who===w).flatMap(g=>g.items);return `${a.filter(x=>x.done).length}/${a.length}`};
+  return `<div class="seg">${['suami','isteri','bersama'].map(w=>`<button class="${listWho===w?'on':''}" data-act="listWho" data-w="${w}">${av(w)}${WHO_L[w]}</button>`).join('')}</div>
+  <div class="search">${icon('search',20)}<input id="q" type="search" placeholder="Cari item atau catatan…" value="${esc(query)}" autocomplete="off"></div><div id="clist"></div>
+  <button class="btn ghost block" data-act="addGroup">${icon('plus',18)} Kategori baharu untuk ${WHO_L[listWho]}</button>`;
+}
+function renderList(){
+  const box=$('clist');if(!box)return;
+  const q=query.trim().toLowerCase(),f=g=>g.who===listWho,[n,N]=progress(f);
+  const F=[['all','Semua'],['todo','Belum selesai'],['due','Bertarikh'],['done','Selesai']];
+  let html=`<div class="card"><div class="summary"><div class="num">${n}<span class="mut" style="font-size:18px">/${N}</span></div><div class="grow"><div class="sm mut" style="margin-bottom:6px">${listWho==='bersama'?'item bersama':'item untuk '+esc(PEOPLE[listWho].name)} selesai</div><div class="bar"><span style="width:${N?n/N*100:0}%"></span></div></div></div></div>
+  <div class="chips">${F.map(([k,l])=>`<button class="chip ${filter===k?'on':''}" data-act="filter" data-f="${k}">${l}</button>`).join('')}
+    <button class="chip" data-act="expandAll">${[...openGroups].some(i=>data.groups[i]&&f(data.groups[i]))?'Tutup semua':'Buka semua'}</button></div>`;
+  if(filter==='due'){
+    const r=[];data.groups.forEach((g,i)=>{if(!f(g))return;g.items.forEach((x,j)=>{if(x.due&&(!q||x.t.toLowerCase().includes(q)))r.push({x,i,j,g})})});
+    r.sort((a,b)=>a.x.due.localeCompare(b.x.due));
+    box.innerHTML=html+`<div class="card list">${r.map(o=>itemRow(o.x,o.i,o.j,o.g.name)).join('')||'<p class="empty">Tiada item bertarikh.</p>'}</div>`;
+    return;
+  }
+  let shown=0;
+  html+=data.groups.map((g,i)=>{
+    if(!f(g))return '';
+    const vis=g.items.map((x,j)=>[x,j]).filter(([x])=>(filter==='all'||(filter==='todo'?!x.done:!!x.done))&&(!q||String(x.t).toLowerCase().includes(q)||String(x.note||'').toLowerCase().includes(q)||g.name.toLowerCase().includes(q)));
+    if(q&&!vis.length)return '';
+    shown++;
+    const done=g.items.filter(x=>x.done).length,open=openGroups.has(i)||!!q,full=g.items.length&&done===g.items.length;
+    return `<section class="card grp ${open?'open':''} ${full?'full':''}">
+      <button class="ghead" data-act="tgGroup" data-i="${i}" aria-expanded="${open}"><div class="gt"><b>${esc(g.name)}</b><span class="mut sm">${done}/${g.items.length}</span></div><div class="bar thin"><span style="width:${g.items.length?done/g.items.length*100:0}%"></span></div>${icon('down',20)}</button>
+      ${open?`<div class="gbody">${vis.map(([x,j])=>itemRow(x,i,j)).join('')||'<p class="empty sm">Tiada item dalam penapis ini.</p>'}
+        <form class="add" data-i="${i}"><input name="t" placeholder="Tambah item baharu…" enterkeyhint="done"><button class="btn sm" aria-label="Tambah">${icon('plus',18)}</button></form>
+        <div style="text-align:right"><button class="link sm" data-act="editGroup" data-i="${i}">Namakan semula / padam kategori</button></div></div>`:''}
+    </section>`;
+  }).join('');
+  if(!shown)html+='<div class="card empty">Tiada padanan.</div>';
+  box.innerHTML=html;
+}
+
+function vPlan(){
+  const k=jtab,arr=data[k];
+  let top='';
+  if(k==='doha')top='<div class="notice">Transit 18j 25m. Hotel percuma tidak layak, jadi sasarkan hotel berbayar. Jika penat, cukup Souq Waqif dan Corniche. Jadual tertakluk kepada imigresen dan cuaca.</div>';
+  else top=`<div class="notice">Mekah 29 Jun–3 Jul · Taif 3–4 Jul · Mekah 4–5 Jul · Madinah 5–10 Jul · Doha 10–11 Jul.<br>Umrah kedua dari Miqat Wadi Mahram semasa pulang dari Taif. Kereta api Haramain ke Madinah. <button class="link sm" data-act="guideK" data-k="taif" style="padding:0">Butiran Susunan D</button></div>
+  <div class="card"><div class="ch" style="margin-bottom:8px"><h3 style="font-size:16px">${icon('clock',18)} Waktu solat (anggaran awal Julai)</h3></div>
+  <div class="ptimes"><span></span><span class="h">Subuh</span><span class="h">Zuhur</span><span class="h">Asar</span><span class="h">Maghrib</span><span class="h">Isyak</span>
+  <span class="c">Mekah/Taif</span><span>4:20</span><span>12:25</span><span>15:45</span><span>19:10</span><span>20:40</span>
+  <span class="c">Madinah</span><span>4:10</span><span>12:25</span><span>15:50</span><span>19:20</span><span>20:50</span></div>
+  <p class="sm mut" style="margin:8px 0 0">Anggaran kasar sahaja. Semak waktu tepat dalam aplikasi Nusuk atau aplikasi waktu solat.</p></div>`;
+  return `<div class="seg"><button class="${k==='days'?'on':''}" data-act="seg" data-k="days">Itinerari harian</button><button class="${k==='doha'?'on':''}" data-act="seg" data-k="doha">Transit Doha</button></div>
+  ${top}
+  <div class="tl">${arr.map((x,i)=>`<div class="tli ${x.done?'done':''}">
+    <button class="dot" data-act="toggleDay" data-k="${k}" data-i="${i}" aria-label="Tanda selesai">${icon('check',14)}</button>
+    <div class="card"><div class="tlh"><div>${k==='days'?`<span class="day">Hari ${i+1}</span>`:''}<b>${esc(k==='days'?x.date:x.time)}</b>${k==='days'&&x.place?`<span class="tag gold" style="margin-top:4px">${esc(x.place)}</span>`:''}</div>
+      <button class="ibtn" data-act="editDay" data-k="${k}" data-i="${i}" aria-label="Sunting">${icon('edit',18)}</button></div>
+      ${x.plan?`<p class="pre">${esc(x.plan)}</p>`:'<p class="pre mut sm">Tiada butiran.</p>'}
+      ${x.niat?`<div class="meta niat">${icon('pin',16)}<div><b>Lokasi niat umrah:</b> ${esc(x.niat)}</div></div>`:''}
+      ${x.solat?`<div class="meta solat">${icon('clock',16)}<div class="pre"><b>Solat berjemaah:</b>\n${esc(x.solat)}</div></div>`:''}
+    </div></div>`).join('')}</div>
+  <button class="btn ghost block" data-act="addDay" data-k="${k}">${icon('plus',18)} Tambah ${k==='days'?'hari / aktiviti':'aktiviti Doha'}</button>`;
+}
+
+function vBudget(){
+  const m=money();
+  return `<div class="card">
+    <small class="mut">Unjuran kos keseluruhan (berdua)</small>
+    <div class="total">${rm(m.P)}</div>
+    <div class="bar"><span style="width:${m.P?Math.min(100,m.pd/m.P*100):0}%"></span></div>
+    <p class="sm mut" style="margin:6px 0 14px">${m.P?Math.round(m.pd/m.P*100):0}% telah dibayar</p>
+    <div class="stats" style="margin:0"><div class="stat"><small>Telah dibayar</small><b>${rm0(m.pd)}</b></div><div class="stat"><small>Baki diperlukan</small><b>${rm0(m.rem)}</b></div><div class="stat"><small>Seorang</small><b>${rm0(m.P/2)}</b></div></div>
+    <p class="sm mut" style="margin:12px 0 0;border-top:1px solid var(--line);padding-top:10px">Anggaran asal: <b>${rm(m.est)}</b></p>
+  </div>
+  ${m.u?`<div class="notice warn">${m.u} item ditanda sudah dibayar tetapi amaun belum diisi. Jumlah keseluruhan belum lengkap.</div>`:''}
+  <div class="sec"><h2>Perbelanjaan</h2><span class="sm mut">${data.budget.length} item</span></div>
+  <div class="card list">${data.budget.map((b,i)=>{const [s,c]=bStatus(b);return `<div class="brow" data-act="editBudget" data-i="${i}">
+    <div class="grow"><div class="nm">${esc(b.name)}</div><span class="tag ${c}" style="margin-top:5px">${s}</span></div>
+    <div class="amt"><b>${unknown(b)?'—':rm0(projected(b))}</b><small>${b.paid?(paidValue(b)?'dibayar '+rm0(paidValue(b)):''):'baki '+rm0(remaining(b))}</small></div>${icon('chev',16)}</div>`}).join('')}</div>
+  <button class="btn ghost block" data-act="addBudget">${icon('plus',18)} Tambah perbelanjaan</button>
+  <div class="notice" style="margin-top:12px">Semua kadar ialah anggaran untuk dua orang, bukan harga disahkan. Kos kereta Mekah–Taif dan Taif–Madinah ialah anggaran kasar, jadi sahkan dengan pengendali. Masukkan deposit dalam <b>Jumlah telah dibayar</b>, dan hidupkan <b>Bayaran selesai sepenuhnya</b> hanya apabila selesai. Dana kecemasan ialah simpanan, bukan perbelanjaan.</div>`;
+}
+
+/* ---------- Panduan umrah ---------- */
+const PANDUAN=[
+ {id:'ringkas',t:'Enam langkah umrah',h:`<div class="steps">${['Ihram & niat di miqat','Tawaf 7 pusingan','Solat sunat tawaf','Minum Zamzam','Saie 7 kali','Tahallul'].map((s,i)=>`<div class="step"><i>${i+1}</i>${s}</div>`).join('')}</div>
+  <h4>Rukun umrah (wajib dilakukan sendiri, tidak boleh diganti dam)</h4><ol><li>Niat ihram</li><li>Tawaf</li><li>Saie</li><li>Bercukur atau bergunting</li><li>Tertib (mengikut urutan)</li></ol>
+  <h4>Wajib umrah (jika ditinggalkan, umrah sah tetapi dikenakan dam)</h4><ul><li>Berniat ihram di miqat</li><li>Menjauhi larangan ihram</li></ul>
+  <h4>Sunat</h4><p>Mandi sunat ihram, solat sunat ihram, talbiah, doa, solat sunat tawaf dan minum Zamzam.</p>`},
+ {id:'niat',t:'Ihram, miqat & lafaz niat',h:`<h4>Persediaan sebelum niat</h4><ul><li>Potong kuku, gunting misai, buang bulu yang perlu. Selepas niat, semua ini dilarang.</li><li>Mandi sunat ihram dan pakai wangian pada badan sahaja.</li><li>Lelaki memakai dua helai kain ihram. Wanita memakai pakaian biasa yang menutup aurat, tanpa menutup muka dan tapak tangan.</li><li>Solat sunat ihram dua rakaat jika berpeluang.</li></ul>
+  <h4>Lokasi niat dalam perjalanan ini</h4><ul><li><b>Umrah pertama (29 Jun):</b> dalam pesawat QR1248 sebelum melintasi miqat. Dengar pengumuman kru.</li><li><b>Umrah kedua (4 Jul):</b> Masjid Miqat Wadi Mahram di jalan Al-Hada semasa pulang dari Taif, atau Miqat Qarnul Manazil (As-Sayl Al-Kabir) jika ikut lebuh raya.</li><li><b>Jika mahu umrah tambahan semasa di Mekah:</b> Masjid Aisyah, Tan'im.</li></ul>
+  <h4>Lafaz niat umrah</h4><div class="ar">نَوَيْتُ الْعُمْرَةَ وَأَحْرَمْتُ بِهَا لِلّٰهِ تَعَالَى</div><p class="rumi">Nawaitul 'umrata wa ahramtu bihaa lillaahi ta'aalaa.</p><p>Maksudnya: Sahaja aku mengerjakan umrah dan berihram dengannya kerana Allah Taala.</p><p class="sm mut">Niat dalam hati ialah rukun. Melafazkannya hanya sunat.</p>
+  <h4>Talbiah</h4><div class="ar">لَبَّيْكَ اللّٰهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيْكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيْكَ لَكَ</div><p class="rumi">Labbaikallaahumma labbaik, labbaika laa syariika laka labbaik, innal hamda wan-ni'mata laka wal-mulk, laa syariika lak.</p><p>Baca dari selepas niat sehingga memulakan tawaf. Lelaki menguatkan suara, wanita membaca perlahan.</p>`},
+ {id:'larangan',t:'Larangan ihram & dam',h:`<h4>Untuk lelaki dan wanita</h4><ul><li>Memakai wangian pada badan atau pakaian</li><li>Memotong atau mencabut rambut dan bulu, memotong kuku</li><li>Memburu binatang darat</li><li>Akad nikah</li><li>Hubungan suami isteri dan perbuatan yang membawa kepadanya</li></ul>
+  <h4>Lelaki</h4><ul><li>Menutup kepala</li><li>Memakai pakaian berjahit yang mengikut bentuk badan</li></ul><h4>Wanita</h4><ul><li>Menutup muka (niqab)</li><li>Memakai sarung tangan</li></ul>
+  <h4>Jika terlanggar</h4><ul><li>Sengaja: berdosa dan dikenakan dam.</li><li>Terlupa atau jahil, jenis "berseronok" (wangian, pakaian): tiada dam. Hentikan sebaik sahaja teringat.</li><li>Terlupa atau jahil, jenis "merosakkan" (rambut, kuku): tetap dikenakan dam.</li><li>Bersetubuh sebelum bergunting: umrah rosak, perlu disempurnakan dan diqada, serta dikenakan dam.</li></ul>`},
+ {id:'tawaf',t:'Tawaf',h:`<ol><li>Pastikan berwuduk. Niat tawaf dalam hati sebelum mula.</li><li>Mula sejajar Hajarul Aswad (lampu hijau di dinding). Istilam: angkat tangan kanan ke arah Hajarul Aswad dan sebut "Bismillahi Allahu akbar".</li><li>Pusing 7 kali dengan Kaabah di sebelah kiri. Setiap pusingan bermula dan berakhir di Hajarul Aswad.</li><li>Lelaki: idtiba' (bahu kanan terbuka) dan ramal (langkah pendek dan pantas) pada 3 pusingan pertama jika tidak sesak.</li><li>Antara Rukun Yamani dan Hajarul Aswad, baca doa "Rabbana aatina fid-dunya hasanah…".</li></ol>
+  <h4>Perkara yang menyebabkan pusingan tidak sah</h4><ul><li>Masuk ke dalam Hijir Ismail</li><li>Memijak syazarwan (tapak dinding Kaabah) atau memegang dinding Kaabah sambil berjalan</li></ul><p>Pusingan itu perlu diulang.</p>
+  <p><b>Jika wuduk terbatal:</b> keluar, ambil wuduk semula, dan sambung dari tempat terhenti.</p><p class="sm mut">Tips: tingkat atas (bumbung) kurang sesak tetapi pusingannya lebih jauh. Gunakan kaunter tasbih supaya tidak keliru bilangan.</p>`},
+ {id:'solatzam',t:'Solat sunat tawaf & Zamzam',h:`<ul><li>Dua rakaat selepas tawaf, paling utama di belakang Maqam Ibrahim jika tidak menghalang orang bertawaf. Jika sesak, solat di mana-mana dalam masjid.</li><li>Rakaat pertama: al-Fatihah dan al-Kafirun. Rakaat kedua: al-Fatihah dan al-Ikhlas. Berdoa selepas salam.</li><li>Minum air Zamzam sambil menghadap kiblat dan berdoa dengan hajat masing-masing. Jika sesak atau letih, boleh dilangkau kerana hukumnya sunat.</li></ul>`},
+ {id:'saie',t:"Sa'ie",h:`<ul><li>Tujuh perjalanan antara Safa dan Marwah. Safa ke Marwah dikira satu, Marwah ke Safa dikira dua, dan seterusnya. Perjalanan ketujuh berakhir di Marwah.</li><li>Mula di Safa: naik sedikit, menghadap Kaabah, angkat tangan dan berdoa.</li><li>Lelaki berlari-lari anak di antara dua lampu hijau. Wanita berjalan biasa.</li><li>Suci daripada hadas bukan syarat sah saie, tetapi saie mesti dilakukan selepas tawaf.</li></ul>`},
+ {id:'tahallul',t:'Tahallul',h:`<ul><li><b>Lelaki:</b> bercukur seluruh kepala lebih afdal, tetapi bergunting juga sah.</li><li><b>Wanita:</b> gunting hujung rambut kira-kira seruas jari. Wanita tidak bercukur.</li><li>Minimum tiga helai rambut kepala.</li><li>Selepas tahallul, semua larangan ihram tamat dan umrah selesai.</li></ul><p class="sm mut">Simpan gunting kecil dalam bagasi daftar masuk, bukan dalam beg kabin.</p>`},
+ {id:'haid',t:'Wanita & haid',h:`<ul><li>Wanita yang haid tetap berniat ihram di miqat seperti biasa.</li><li>Tawaf ditangguhkan sehingga suci dan selepas mandi wajib. Kemudian sempurnakan saie dan tahallul.</li><li>Sepanjang menunggu, larangan ihram masih terpakai.</li><li>Tawaf Wada' gugur bagi wanita yang haid atau nifas.</li><li>Bagi menangguhkan haid dengan ubat, berbincang dengan doktor 2–3 bulan lebih awal.</li></ul>`},
+ {id:'wada',t:"Tawaf Wada'",h:`<ul><li>Tawaf Wada' ialah tawaf selamat tinggal sebelum meninggalkan Mekah: 7 pusingan, tanpa saie dan tanpa berpakaian ihram.</li><li><b>5 Jul (ke Madinah):</b> lakukan selepas Subuh, kemudian terus check-out dan ke stesen Haramain.</li><li><b>3 Jul (ke Taif dan akan kembali):</b> sahkan dengan ustaz atau mutawif sama ada perlu.</li><li>Wanita yang haid atau nifas dikecualikan.</li></ul>`},
+ {id:'madinah',t:'Adab di Madinah & Raudhah',h:`<ul><li>Ziarah ke Masjid Nabawi bukan sebahagian daripada umrah, tetapi sangat dituntut.</li><li>Beri salam kepada Rasulullah ﷺ, kemudian kepada Abu Bakar dan Umar r.a., dengan suara perlahan dan beradab.</li><li>Raudhah: masuk ikut slot Nusuk, jangan berebut, solat sunat dan berdoa secara ringkas supaya orang lain juga berpeluang.</li><li>Masjid Quba: berwuduk dari hotel dan solat sunat dua rakaat di sana.</li></ul>`},
+ {id:'zamzam',t:'Bawa pulang air Zamzam',h:`<pre class="pre" style="font:inherit">${esc(GUIDE.zamzam.how)}</pre>`},
+ {id:'rujukan',t:'Rujukan',h:`<p>Ringkasan ini disusun berpandukan panduan umrah AkuIslam serta sumber rasmi. Baca rujukan penuh untuk doa lengkap dan soalan lazim, dan rujuk ustaz atau mutawif bagi masalah khusus.</p><div class="how" style="margin-top:0"><div class="links">${['akuislam','nusuk','moh'].map(k=>`<a target="_blank" rel="noopener" href="${L[k][1]}">${L[k][0]} ${icon('ext',16)}</a>`).join('')}</div></div>`}
+];
+function vGuide(){
+  return `<div class="notice">Panduan ringkas mengikut mazhab Syafie. Ketik tajuk untuk membuka.</div>`+PANDUAN.map((p,i)=>`<section class="card acc ${openP.has(p.id)?'open':''}" id="p-${p.id}"><button data-act="tgP" data-k="${p.id}"><span class="pn">${i+1}</span><b>${p.t}</b>${icon('down',20)}</button>${openP.has(p.id)?`<div class="body">${p.h}</div>`:''}</section>`).join('');
+}
+
+const PF=[['role','Peranan'],['name','Nama penuh (ikut pasport)'],['birth','Tarikh lahir','date'],['nationality','Warganegara'],['passport','No. pasport (disamarkan)'],['issued','Tarikh dikeluarkan','date'],['expiry','Tarikh tamat','date'],['identity','MyKad (disamarkan)'],['eticket','No. e-tiket'],['note','Catatan','textarea']];
+function vMore(){
+  if(!sub)return `<div class="card menu">${Object.entries(SUBS).map(([k,[t,ic,d]])=>`<button class="mrow" data-act="sub" data-s="${k}"><span class="mic">${icon(ic)}</span><span class="grow"><b>${t}</b><small>${d}</small></span>${icon('chev',18)}</button>`).join('')}</div>
+    <div class="notice">Jangan simpan nombor pasport penuh, kata laluan atau PIN tempahan dalam aplikasi ini.</div>`;
+  const back=`<button class="back" data-act="back">${icon('back',20)} Lagi</button>`;
+  if(sub==='hotels')return back+data.hotels.map((x,i)=>`<div class="card"><div class="ch"><h3>${esc(x.name)}</h3><button class="ibtn" data-act="editHotel" data-i="${i}" aria-label="Sunting">${icon('edit',18)}</button></div>
+    <dl class="kv"><dt>Check-in</dt><dd>${fmtD(x.from)}</dd><dt>Check-out</dt><dd>${fmtD(x.to)}</dd><dt>Tempoh</dt><dd>${nights(x)} malam</dd><dt>Hotel</dt><dd>${esc(x.hotel)||'<span class="mut">Belum diisi</span>'}</dd>${x.ref?`<dt>Rujukan</dt><dd class="pre">${esc(x.ref)}</dd>`:''}</dl></div>`).join('')
+    +`<button class="btn ghost block" data-act="addHotel">${icon('plus',18)} Tambah penginapan</button>`;
+  if(sub==='profiles'){
+    const limit=new Date(tripStart().getTime()+183*864e5);
+    return back+'<div class="notice">Simpan nombor pasport dan MyKad dalam bentuk disamarkan sahaja. Semak ejaan nama mengikut pasport.</div>'
+    +data.profiles.map((p,i)=>{const ex=toDate(p.expiry),warn=ex&&ex<limit;return `<div class="card"><div class="ch"><h3>${esc(p.role||'Profil')}</h3><button class="ibtn" data-act="editProfile" data-i="${i}" aria-label="Sunting">${icon('edit',18)}</button></div>
+      ${warn?'<div class="notice warn" style="margin-bottom:10px">Pasport tamat kurang 6 bulan selepas tarikh berangkat. Perbaharui sebelum memohon visa.</div>':''}
+      <dl class="kv">${PF.filter(([k])=>k!=='role'&&k!=='note').map(([k,l,t])=>`<dt>${l.replace(/ \(.*\)/,'')}</dt><dd>${p[k]?(t==='date'?fmtD(p[k]):esc(p[k])):'<span class="mut">—</span>'}</dd>`).join('')}</dl>
+      ${p.note?`<p class="pre sm mut" style="margin-top:10px">${esc(p.note)}</p>`:''}</div>`}).join('');
+  }
+  if(sub==='info')return back+[['title','Tarikh / tajuk perjalanan'],['flights','Penerbangan'],['timeline','Garis masa persediaan'],['notes','Nota peribadi']].map(([k,l])=>`<div class="card"><div class="ch"><h3>${l}</h3><button class="ibtn" data-act="editText" data-k="${k}" aria-label="Sunting">${icon('edit',18)}</button></div><p class="pre">${esc(data[k])||'<span class="mut">Belum diisi. Ketik pensel untuk menulis.</span>'}</p></div>`).join('');
+  if(sub==='links')return back+`<div class="card list">${Object.values(L).concat([['Saudi eVisa – semakan status','https://visa.visitsaudi.com/'],['Discover Qatar – stopover','https://www.discoverqatar.qa/stopover/']]).filter((v,i,a)=>a.findIndex(w=>w[0]===v[0])===i).map(([n,u])=>`<a class="lrow" target="_blank" rel="noopener" href="${u}"><span class="mic">${icon('link',20)}</span><span class="grow">${n}</span>${icon('ext',18)}</a>`).join('')}</div>`;
+  if(sub==='sync'){
+    const size=JSON.stringify(data).length;let pre=null;try{pre=localStorage.getItem(PRE_KEY)}catch(e){}
+    return back+`<div class="card"><div class="ch"><h3>Google Sheet</h3><span class="pill-sync ${cloud.state}" style="color:var(--g8);background:var(--g0);border-color:var(--g1)"><i></i>${PILL[cloud.state]}</span></div>
+      <p id="syncMsg" class="sm" style="margin:0 0 12px">${esc(cloud.msg)}</p>
+      <div class="row"><button class="btn" data-act="pushNow">Simpan sekarang</button><button class="btn soft" data-act="pull">Muat semula dari Sheet</button></div>
+      <p class="sm" style="margin:12px 0 0">Kunci akses: <b>${accessKey?'disimpan pada peranti ini':'belum diisi'}</b> <button class="link sm" data-act="setKey" style="padding:0 0 0 6px">${accessKey?'Tukar':'Isi'}</button></p>
+      ${backups().length?`<p class="sm" style="margin:8px 0 0">Salinan telefon sebelum diganti oleh data Sheet: ${backups().map(([k,l])=>`<button class="link sm" data-act="dlBackup" data-k="${k}" style="padding:0 6px 0 0">${l}</button>`).join('')}</p>`:''}
+      <p class="sm mut" style="margin:12px 0 6px">Saiz data: ${Math.round(size/1000)}k daripada had 49k aksara</p><div class="bar thin"><span style="width:${Math.min(100,size/490)}%"></span></div>
+      <p style="margin:12px 0 0"><a target="_blank" rel="noopener" href="${SHEET_URL}">Buka Google Sheet ${icon('ext',14)}</a></p></div>
+    <div class="card"><div class="ch"><h3>Sandaran</h3></div>
+      <p class="sm mut" style="margin-top:0">Google Sheet ialah pangkalan data utama. Eksport fail JSON sekali-sekala sebagai simpanan tambahan. Import akan menggantikan data semasa.</p>
+      <div class="row"><button class="btn soft" data-act="export">Eksport</button><button class="btn soft" data-act="import">Import</button><button class="btn soft" data-act="print">Cetak</button></div>
+      ${pre?'<p class="sm" style="margin:12px 0 0">Salinan data sebelum kemas kini versi 2 tersimpan pada peranti ini. <button class="link sm" data-act="exportPre" style="padding:0">Muat turun</button></p>':''}
+      ${storageOK?'':'<p class="sm" style="color:var(--red)">Storan pelayar tidak tersedia. Pastikan penyegerakan berjaya sebelum menutup halaman.</p>'}</div>
+    <div class="card"><div class="ch"><h3>Zon bahaya</h3></div><p class="sm mut" style="margin-top:0">Tetapan semula akan memadam semua perubahan dan menulis ganti data dalam Google Sheet.</p><button class="btn warn" data-act="reset">Tetapkan semula ke data asal</button></div>`;
+  }
+  return back;
+}
+
+function renderWelcome(){
+  $('welcome').innerHTML=who?'':`<div class="welcome"><div class="box"><span class="eyebrow">Umrah DIY 2027</span><h2>Assalamualaikum.<br>Siapa yang sedang guna?</h2><p>Pilih nama untuk melihat senarai semak, peringatan dan dokumen anda. Pilihan ini disimpan pada peranti ini dan boleh ditukar bila-bila masa.</p>
+  ${['suami','isteri'].map(k=>`<button class="pbtn" data-act="setWho" data-w="${k}">${av(k)}<span><b>${PEOPLE[k].name}</b><br><small>${PEOPLE[k].role}</small></span></button>`).join('')}</div></div>`;
+}
+
+/* =====================================================================
+   9. HELAIAN SUNTING
+   ===================================================================== */
+function guideHTML(k){
+  const g=GUIDE[k];if(!g)return '';
+  return `<div class="how"><h4>${icon('info',14)} Cara & panduan: ${esc(g.t)}</h4><div class="pre">${esc(g.how)}</div>${g.links?`<div class="links">${g.links.map(l=>`<a target="_blank" rel="noopener" href="${L[l][1]}">${L[l][0]} ${icon('ext',16)}</a>`).join('')}</div>`:''}</div>`;
+}
+function openEditor(o){
+  ed=o;$('shT').textContent=o.title;
+  $('shB').innerHTML=(o.top||'')+(o.fields||[]).map((f,n)=>{
+    const v=o.obj[f.k],id='f'+n;
+    if(f.type==='checkbox')return `<label class="sw" style="margin-top:16px"><input type="checkbox" id="${id}" ${v?'checked':''}><span class="tr"></span>${esc(f.label)}</label>`;
+    if(f.type==='textarea')return `<label for="${id}">${esc(f.label)}</label><textarea id="${id}" rows="${f.rows||4}">${esc(v)}</textarea>`;
+    const num=f.type==='number';
+    return `${f.open?`<div class="${f.open}">`:''}<div><label for="${id}">${esc(f.label)}</label><input id="${id}" type="${num?'text':(f.type||'text')}" ${num?'inputmode="decimal"':''} value="${esc(v)}" placeholder="${esc(f.ph||'')}"></div>${f.close?'</div>':''}`;
+  }).join('')+(o.extra||'');
+  $('shDel').hidden=!o.del;$('shSave').hidden=!(o.fields&&o.fields.length);
+  $('ov').classList.add('show');
+  if(o.focus)setTimeout(()=>{const el=$('f0');el&&el.focus()},250);
+}
+function applyEditor(){
+  (ed.fields||[]).forEach((f,n)=>{const el=$('f'+n);let v=f.type==='checkbox'?el.checked:el.value;
+    if(f.type==='number'){v=String(v).replace(/[^\d.]/g,'');if(v!==''&&!(Number(v)>=0))v='0'}
+    if(f.type==='date'&&!v&&f.k==='due'){delete ed.obj.due;return}
+    ed.obj[f.k]=v});
+}
+function closeEditor(){$('ov').classList.remove('show');ed=null}
+function saveEditor(){
+  if(!ed)return;applyEditor();
+  if(ed.create&&ed.create(ed.obj)===false){toast('Sila isi nama');return}
+  closeEditor();save();refresh();toast('Disimpan');
+}
+
+/* =====================================================================
+   10. TINDAKAN
+   ===================================================================== */
+const DAYF=[{k:'date',label:'Tarikh'},{k:'place',label:'Lokasi'},{k:'plan',label:'Rancangan',type:'textarea',rows:5},{k:'niat',label:'Lokasi niat umrah (jika ada)',type:'textarea',rows:2},{k:'solat',label:'Solat berjemaah',type:'textarea',rows:3},{k:'done',label:'Tanda selesai',type:'checkbox'}];
+const DOHAF=[{k:'time',label:'Masa'},{k:'plan',label:'Aktiviti',type:'textarea'},{k:'done',label:'Tanda selesai',type:'checkbox'}];
+const BUDF=[{k:'name',label:'Perkara'},{k:'rate',label:'Kadar anggaran (RM)',type:'number',ph:'0',open:'two'},{k:'qty',label:'Kuantiti',type:'number',ph:'1',close:1},{k:'actual',label:'Kos sebenar (RM)',type:'number',ph:'Belum diisi',open:'two'},{k:'paidAmount',label:'Telah dibayar (RM)',type:'number',ph:'Belum diisi',close:1},{k:'date',label:'Tarikh bayaran terakhir',type:'date'},{k:'note',label:'Catatan / rujukan / pecahan bayaran',type:'textarea',rows:3},{k:'paid',label:'Bayaran selesai sepenuhnya',type:'checkbox'}];
+const HOTF=[{k:'name',label:'Lokasi'},{k:'from',label:'Check-in',type:'date',open:'two'},{k:'to',label:'Check-out',type:'date',close:1},{k:'hotel',label:'Nama hotel'},{k:'ref',label:'Rujukan tempahan / catatan',type:'textarea',rows:3}];
+const ITEMF=[{k:'t',label:'Item',type:'textarea',rows:2},{k:'due',label:'Tarikh peringatan (kosongkan jika tiada)',type:'date'},{k:'note',label:'Catatan',type:'textarea',rows:3},{k:'done',label:'Tanda selesai',type:'checkbox'}];
+const TEXTL={title:'Tarikh / tajuk perjalanan',flights:'Penerbangan',timeline:'Garis masa persediaan',notes:'Nota peribadi'};
+const go=(t,s)=>{tab=t;sub=s||null;render();scrollTo({top:0})};
+
+const ACT={
+  tab:t=>go(t.dataset.t),
+  sub:t=>go('more',t.dataset.s),
+  back:()=>go('more'),
+  pill:()=>go('more','sync'),
+  setWho:t=>{who=t.dataset.w;listWho=who;try{localStorage.setItem(WHO_KEY,who)}catch(e){}render();toast('Assalamualaikum, '+PEOPLE[who].short)},
+  switchWho:()=>{if(!who){renderWelcome();return}who=who==='suami'?'isteri':'suami';listWho=who;try{localStorage.setItem(WHO_KEY,who)}catch(e){}render();toast('Kini: '+PEOPLE[who].short)},
+  listWho:t=>{listWho=t.dataset.w;openGroups.clear();render()},
+  listDue:()=>{listWho=who||'suami';filter='due';go('list')},
+  toggle:(t,i,j)=>{const x=data.groups[i].items[j];x.done=!x.done;save();refresh();if(x.done&&tab==='home')toast('Selesai ✓')},
+  tgGroup:(t,i)=>{openGroups.has(i)?openGroups.delete(i):openGroups.add(i);renderList()},
+  expandAll:()=>{const mineIdx=data.groups.map((g,i)=>g.who===listWho?i:-1).filter(i=>i>=0);if(mineIdx.some(i=>openGroups.has(i)))mineIdx.forEach(i=>openGroups.delete(i));else mineIdx.forEach(i=>openGroups.add(i));renderList()},
+  filter:t=>{filter=t.dataset.f;renderList()},
+  editItem:(t,i,j)=>{const x=data.groups[i].items[j];openEditor({title:'Butiran item',obj:x,top:x.k?guideHTML(x.k):'',fields:ITEMF,del:()=>data.groups[i].items.splice(j,1)})},
+  guideK:t=>openEditor({title:GUIDE[t.dataset.k].t,obj:{},top:guideHTML(t.dataset.k)}),
+  editGroup:(t,i)=>openEditor({title:'Kategori',obj:data.groups[i],fields:[{k:'name',label:'Nama kategori'}],del:()=>{if(data.groups[i].items.length&&!confirm(`Kategori ini mengandungi ${data.groups[i].items.length} item. Padam semuanya?`))return false;data.groups.splice(i,1);openGroups.clear()}}),
+  addGroup:()=>openEditor({title:'Kategori baharu ('+WHO_L[listWho]+')',obj:{name:'',who:listWho,items:[]},fields:[{k:'name',label:'Nama kategori'}],focus:1,create:o=>{if(!o.name.trim())return false;data.groups.push(o);openGroups.add(data.groups.length-1)}}),
+  tgP:t=>{const k=t.dataset.k;openP.has(k)?openP.delete(k):openP.add(k);render();const el=$('p-'+k);if(el&&openP.has(k))el.scrollIntoView({block:'start',behavior:'smooth'})},
+  seg:t=>{jtab=t.dataset.k;render()},
+  toggleDay:(t,i,j,k)=>{data[k][i].done=!data[k][i].done;save();render()},
+  editDay:(t,i,j,k)=>openEditor({title:k==='days'?'Sunting hari':'Sunting aktiviti Doha',obj:data[k][i],fields:k==='days'?DAYF:DOHAF,del:()=>data[k].splice(i,1),
+    extra:`<div class="row" style="margin-top:14px"><button class="btn soft sm" data-act="mv" data-k="${k}" data-i="${i}" data-d="-1" ${i===0?'disabled':''}>${icon('up',16)} Alih ke atas</button><button class="btn soft sm" data-act="mv" data-k="${k}" data-i="${i}" data-d="1" ${i===data[k].length-1?'disabled':''}>${icon('down',16)} Alih ke bawah</button></div>`}),
+  mv:(t,i,j,k)=>{const d=+t.dataset.d,a=data[k],n=i+d;if(n<0||n>=a.length)return;applyEditor();[a[i],a[n]]=[a[n],a[i]];closeEditor();save();render()},
+  addDay:(t,i,j,k)=>openEditor({title:k==='days'?'Hari / aktiviti baharu':'Aktiviti Doha baharu',obj:k==='days'?{date:'',place:'',plan:'',niat:'',solat:'',done:false}:{time:'',plan:'',done:false},fields:k==='days'?DAYF:DOHAF,focus:1,create:o=>{data[k].push(o)}}),
+  editBudget:(t,i)=>openEditor({title:'Sunting perbelanjaan',obj:data.budget[i],fields:BUDF,del:()=>data.budget.splice(i,1)}),
+  addBudget:()=>openEditor({title:'Perbelanjaan baharu',obj:{name:'',rate:'',qty:1,actual:'',paid:false,paidAmount:'',date:'',note:''},fields:BUDF,focus:1,create:o=>{if(!o.name.trim())return false;data.budget.push(o)}}),
+  editHotel:(t,i)=>openEditor({title:'Sunting penginapan',obj:data.hotels[i],fields:HOTF,del:()=>data.hotels.splice(i,1),top:/taif/i.test(data.hotels[i].name)?guideHTML('taif'):''}),
+  addHotel:()=>openEditor({title:'Penginapan baharu',obj:{name:'',from:'',to:'',hotel:'',ref:''},fields:HOTF,focus:1,create:o=>{if(!o.name.trim())return false;data.hotels.push(o)}}),
+  editProfile:(t,i)=>openEditor({title:'Sunting profil',obj:data.profiles[i],fields:PF.map(([k,label,type])=>({k,label,type}))}),
+  editText:t=>{const k=t.dataset.k;openEditor({title:TEXTL[k],obj:data,fields:[{k,label:TEXTL[k],type:k==='title'?'text':'textarea',rows:10}]})},
+  pushNow:()=>{if(!cloud.ready){toast('Penyegerakan belum bersambung');return}pushCloud()},
+  pull:()=>pullCloud(true),
+  setKey:()=>{if(askKey()){render();pullCloud()}},
+  dlBackup:t=>{let s=null;try{s=localStorage.getItem(t.dataset.k)}catch(e){}if(s)download(s,'Umrah_DIY_2027_salinan_telefon.json')},
+  export:()=>download(JSON.stringify(data,null,2),'Umrah_DIY_2027_sandaran.json'),
+  exportPre:()=>{let s=null;try{s=localStorage.getItem(PRE_KEY)}catch(e){}if(s)download(s,'Umrah_DIY_2027_sebelum_v2.json')},
+  import:()=>$('importFile').click(),
+  print:()=>window.print(),
+  reset:()=>{if(confirm('Padam semua perubahan dan kembali ke data asal?')&&confirm('Pasti? Data dalam Google Sheet juga akan ditulis ganti.')){data=clone(initial);migrate();save();render();toast('Data ditetapkan semula')}},
+  close:()=>closeEditor(),
+  edSave:()=>saveEditor(),
+  edDel:()=>{if(!ed||!ed.del)return;if(!confirm('Padam item ini?'))return;if(ed.del()===false)return;closeEditor();save();refresh();toast('Dipadam')}
+};
+function download(text,name){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'application/json'}));a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1500);toast('Fail dimuat turun')}
+
+document.addEventListener('click',e=>{
+  if(e.target===$('ov')){closeEditor();return}
+  const t=e.target.closest('[data-act]');if(!t||t.disabled)return;
+  const f=ACT[t.dataset.act];if(!f)return;
+  e.preventDefault();e.stopPropagation();
+  f(t,+t.dataset.i,+t.dataset.j,t.dataset.k);
+});
+document.addEventListener('submit',e=>{
+  const fm=e.target.closest('form.add');if(!fm)return;e.preventDefault();
+  const i=+fm.dataset.i,v=fm.t.value.trim();if(!v)return;
+  data.groups[i].items.push({t:v,done:false,note:''});save();renderList();
+  const inp=$('clist').querySelector(`form.add[data-i="${i}"] input`);if(inp)inp.focus();
+});
+document.addEventListener('input',e=>{if(e.target.id==='q'){query=e.target.value;renderList()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&ed)closeEditor()});
+$('importFile').addEventListener('change',async e=>{
+  const f=e.target.files[0];e.target.value='';if(!f)return;
+  try{const x=JSON.parse(await f.text());
+    if(!x||!['groups','days','doha','budget','hotels'].every(k=>Array.isArray(x[k]))||!x.groups.every(g=>Array.isArray(g.items)))throw Error();
+    if(confirm('Gantikan data semasa dengan sandaran ini?')){data=x;migrate();save();render();toast('Sandaran diimport')}
+  }catch(err){alert('Fail sandaran tidak sah.')}
+});
+let toastT;function toast(s){const t=$('toast');t.textContent=s;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),1800)}
+
+/* =====================================================================
+   11. GOOGLE SHEET
+   ===================================================================== */
+const PILL={off:'Luar talian',loading:'Memuat…',dirty:'Belum disegerak',saving:'Menyimpan…',ok:'Tersegerak',error:'Ralat segerak',conflict:'Konflik'};
+// API Apps Script (Google Sheet). Versi GitHub Pages menggunakan fetch; versi Apps Script menggunakan google.script.run.
+const API_URL='https://script.google.com/macros/s/AKfycbxctMnqRDJqRGr36eaWMNCgrtG_TuM1S5EC_6vnscyFepwEvnaeXARX-KdsE5ABAFnj/exec';
+const META='umrah2027-meta',KEY_K='umrah2027-kunci';
+function getMeta(){try{return JSON.parse(localStorage.getItem(META))||{}}catch(e){return {}}}
+function setMeta(o){try{localStorage.setItem(META,JSON.stringify({...getMeta(),...o}))}catch(e){}}
+let accessKey='';try{accessKey=localStorage.getItem(KEY_K)||''}catch(e){}
+try{const m=location.hash.match(/[#&]k=([^&]+)/);if(m){accessKey=decodeURIComponent(m[1]);localStorage.setItem(KEY_K,accessKey);history.replaceState(null,'',location.pathname+location.search)}}catch(e){}
+const inGAS=()=>!!(window.google&&google.script&&google.script.run);
+function gas(fn,...a){return new Promise((ok,no)=>google.script.run.withSuccessHandler(ok).withFailureHandler(no)[fn](...a))}
+async function http(payload){
+  const r=await fetch(API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({...payload,key:accessKey}),redirect:'follow'});
+  let j;try{j=await r.json()}catch(e){throw new Error('Jawapan pelayan tidak sah. Pastikan web app di-deploy dengan akses "Anyone".')}
+  if(!j.ok){const e=new Error(j.error||'Ralat pelayan');e.key=j.code==='KEY';throw e}
+  return j;
+}
+const apiLoad=()=>inGAS()?gas('loadData'):http({action:'load'});
+const apiSave=(json,rev)=>inGAS()?gas('saveData',json,rev):http({action:'save',json,rev});
+function askKey(){const k=prompt('Masukkan kunci akses aplikasi (sama seperti ACCESS_KEY dalam Apps Script):',accessKey||'');if(k===null)return false;accessKey=k.trim();try{localStorage.setItem(KEY_K,accessKey)}catch(e){}return true}
+function backups(){return [['umrah2027-tempatan-sebelum-muat','Sebelum muat semula'],['umrah2027-tempatan-konflik','Semasa konflik']].filter(([k])=>{try{return !!localStorage.getItem(k)}catch(e){return false}})}
+function fmtRev(r){const d=new Date(r);return isNaN(d)?String(r||''):d.toLocaleString('ms-MY',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}
+function renderPill(){$('pill').className='pill-sync '+cloud.state;$('pill').innerHTML=`<i></i>${PILL[cloud.state]}`}
+function setCloud(state,msg){cloud.state=state;cloud.msg=msg;renderPill();const m=$('syncMsg');if(m)m.textContent=msg}
+const online=()=>inGAS()||navigator.onLine!==false;
+
+async function pullCloud(manual=false){
+  if(cloud.busy)return;
+  if(manual&&!confirm('Muat semula daripada Google Sheet? Perubahan pada telefon ini yang belum disegerakkan akan diganti (salinan disimpan).'))return;
+  if(!online()){setCloud('off','Tiada internet. Data dibuka dari telefon ini; perubahan akan disegerakkan apabila talian pulih.');return}
+  clearTimeout(cloud.timer);cloud.ready=false;cloud.busy=true;setCloud('loading','Memuatkan Google Sheet…');
+  try{
+    const r=await apiLoad();cloud.busy=false;
+    const raw=JSON.parse(r.json),rawStr=JSON.stringify(raw),m=getMeta();
+    if(!manual&&m.dirty&&m.rev&&m.rev===String(r.rev)){
+      // perubahan dibuat pada telefon ini ketika luar talian, dan Sheet belum berubah: hantar perubahan telefon
+      cloud.saved=rawStr;cloud.rev=r.rev;cloud.ready=true;render();setCloud('dirty','Menghantar perubahan dari telefon ini…');save();return;
+    }
+    if(m.dirty){try{localStorage.setItem('umrah2027-tempatan-sebelum-muat',localStorage.getItem(KEY))}catch(e){}}
+    data=raw;migrate();cloud.saved=rawStr;cloud.rev=r.rev;cloud.ready=true;setMeta({rev:String(r.rev),dirty:false});
+    render();setCloud('ok','Disambungkan • kemas kini terakhir '+fmtRev(r.rev));
+    save();
+    if(manual)toast('Data dimuat semula');else if(m.dirty)toast('Data Sheet lebih baharu digunakan');
+  }catch(e){
+    cloud.busy=false;
+    if(e.key){if(askKey())return pullCloud();setCloud('error','Kunci akses diperlukan untuk menyegerakkan dengan Google Sheet.');return}
+    setCloud('error','Gagal membaca Sheet: '+(e.message||e)+' Data pada telefon ini masih boleh digunakan.');
+  }
+}
+async function pushCloud(){
+  if(!cloud.ready||cloud.busy)return;
+  clearTimeout(cloud.timer);
+  const snap=JSON.stringify(data);
+  if(snap===cloud.saved){setMeta({rev:String(cloud.rev),dirty:false});setCloud('ok','Semua perubahan disimpan • '+fmtRev(cloud.rev));return}
+  if(!online()){setCloud('dirty','Tiada internet. Perubahan disimpan pada telefon ini dan akan dihantar apabila talian pulih.');return}
+  cloud.busy=true;setCloud('saving','Menyimpan ke Google Sheet…');
+  try{
+    const r=await apiSave(snap,cloud.rev);cloud.busy=false;
+    if(r.conflict){cloud.ready=false;try{localStorage.setItem('umrah2027-tempatan-konflik',snap)}catch(e){}
+      setCloud('conflict','Konflik: data Sheet telah diubah pada telefon lain. Tekan "Muat semula dari Sheet". Salinan telefon ini disimpan.');return}
+    cloud.rev=r.rev;cloud.saved=snap;setMeta({rev:String(r.rev),dirty:JSON.stringify(data)!==snap});
+    setCloud('ok','Disimpan ke Google Sheet • '+fmtRev(r.rev));
+    if(JSON.stringify(data)!==snap)pushCloud();
+  }catch(e){
+    cloud.busy=false;
+    if(e.key&&askKey())return pushCloud();
+    setCloud('error','Gagal menyimpan; data kekal pada telefon ini dan akan dicuba semula. '+(e.message||''));
+    cloud.timer=setTimeout(pushCloud,20000);
+  }
+}
+document.addEventListener('visibilitychange',()=>{
+  if(document.visibilityState==='hidden'&&cloud.ready&&JSON.stringify(data)!==cloud.saved)pushCloud();
+  if(document.visibilityState==='visible'&&!cloud.busy){cloud.ready&&JSON.stringify(data)===cloud.saved?pullCloud():(cloud.ready?pushCloud():pullCloud())}
+});
+window.addEventListener('online',()=>{cloud.ready?pushCloud():pullCloud()});
+window.addEventListener('offline',()=>{if(!cloud.busy)setCloud('off','Tiada internet. Aplikasi masih boleh digunakan; perubahan akan dihantar kemudian.')});
+if('serviceWorker' in navigator&&!inGAS()&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+
+render();
+pullCloud();
+</script>
 </body>
 </html>
